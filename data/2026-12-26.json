@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-26",
+ "conclusion": "12/26 彙整測試",
+ "stats": "科技 27 則、免費APP／軟體 21 項",
+ "highlights": [
+  {
+   "title": "軍事科技｜萊茵金屬首批量產型Caracal空降突擊車交付德荷軍方",
+   "summary": "萊茵金屬 10/29 在荷蘭 Ede 交車，首批量產型 Caracal 交付德國聯邦國防軍與荷蘭軍方，合約規劃 2030 年前交付逾 1,500 輛並含 20 年全壽期支援，採賓士 G-Class 464 軍規底盤與 28 種任務套件（原文已確認；Feedly 原連結開啟為 404，改用站上實際原文連結）",
+   "url": "https://www.soft4fun.net/tech/news/rheinmetall-caracal-delivery.htm",
+   "topic": "軍事科技"
+  },
+  {
+   "title": "Xbox Helix 效能據報勝 PS6 約 20%　PS6 光追效能近 RTX 5080",
+   "summary": "傳聞指 PS6 光柵效能近 Radeon RX 9070 XT、光追近 RTX 5080，Xbox Helix 圖形效能估計高約 20%，價格傳聞 800–1,000 美元，Sony 與 Microsoft 均未公佈規格確認（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/25/xbox-helix-ps6-performance/",
+   "topic": "遊戲主機／硬體傳聞"
+  },
+  {
+   "title": "X 免費用戶終於可發長文　iOS 編輯器同步更新",
+   "summary": "X 12/25 宣佈所有用戶含免費用戶皆可發布長文（上限 25,000 字元），不再只限 Premium+，iOS 已推出原生文章檢視器與編輯器、Android 稍後推出；屬平台功能開放、非免費 APP 下載，不列免費表（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/25/x-free-long-articles/",
+   "topic": "社群平台／功能更新"
+  },
+  {
+   "title": "用 AI 做過年素材：Gemini 4 段提示詞做春聯、紅包袋、2027 月曆",
+   "summary": "在 Gemini 任務模式同一對話依序下 4 段提示詞，約 15 分鐘完成角色設定圖、電子賀卡、春聯、9×17 公分紅包袋、8 張 LINE 動態貼圖與 2027 月曆，附提示詞、列印設定與台灣放假日清單；摘要未寫免費方案，不列免費表（原文已確認）",
+   "url": "https://steachs.com/archives/85253",
+   "topic": "AI 應用教學"
+  },
+  {
+   "title": "Google 試算表 EPOCHTODATE 時間戳記轉日期",
+   "summary": "EPOCHTODATE 把 Unix 時間戳記（秒、毫秒或微秒）轉成 UTC 日期時間，台灣時間需再加 8 小時（原文已確認）",
+   "url": "https://steachs.com/archives/85191",
+   "topic": "試算表教學"
+  }
+ ],
+ "groups": [
+  {
+   "topic": "AI／Apple",
+   "items": [
+    {
+     "title": "蘋果AI落後是真的嗎？CEO特納斯首度揭露背後盤算和最大威脅",
+     "summary": "特納斯談 Apple AI 策略盤算與最大威脅（原文已確認）",
+     "url": "https://mrmad.com.tw/apple-ceo-reveals-ai-strategy",
+     "topic": "AI／Apple"
+    }
+   ]
+  },
+  {
+   "topic": "系統與平台（Windows 教學）",
+   "items": [
+    {
+     "title": "Windows 檔案變成唯讀無法儲存或修改怎麼辦",
+     "summary": "唯讀屬性、寫入保護與權限排除，取消唯讀或另存新檔（原文已確認）",
+     "url": "https://steachs.com/archives/85228",
+     "topic": "系統與平台（Windows 教學）"
+    }
+   ]
+  },
+  {
+   "topic": "手機硬體／產業動態",
+   "items": [
+    {
+     "title": "iPhone Air 2 傳出貨僅 900 萬部　iPhone 18 計劃 4,500 萬部",
+     "summary": "傳聞指 iPhone Air 2 出貨計劃 900 萬部、iPhone 18 計劃 4,500 萬部，比例 5:1，未獲 Apple 官方證實（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/26/iphone-air-2-shipment-plan/",
+     "topic": "手機硬體／產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "軟體應用教學",
+   "items": [
+    {
+     "title": "Word 換行符號（段落標記）不顯示或關不掉怎麼辦",
+     "summary": "以顯示／隱藏編輯標記或 Ctrl+Shift+8 切換段落標記，關不掉時改選項設定（原文已確認）",
+     "url": "https://steachs.com/archives/85227",
+     "topic": "軟體應用教學"
+    }
+   ]
+  },
+  {
+   "topic": "AI／產業趨勢",
+   "items": [
+    {
+     "title": "【2027 科技趨勢】2030 年「主權 AI」商機上看 6,000 億美元，企業需建構多模型治理防線",
+     "summary": "Infotech 2027 趨勢報告指 2030 年主權 AI 商機上看 6,000 億美元，企業需建構多模型治理防線（未經原文確認，原文遇 Cloudflare 封鎖，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/26/infotech-tech-trends-2027-sovereign-ai/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+techorange+%28TechOrange%29",
+     "topic": "AI／產業趨勢"
+    }
+   ]
+  },
+  {
+   "topic": "軍事科技",
+   "items": [
+    {
+     "title": "軍事科技｜台船證實海鯤號首度深水潛航，交艦前還有幾道關卡要過",
+     "summary": "台船證實海鯤號 12/24 首度深水潛航，後續仍有測試、交艦時程與預算解凍關卡（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/defence-tech/haikun-first-deep-dive-test.htm",
+     "topic": "軍事科技"
+    },
+    {
+     "title": "軍事科技｜F-22 首度在座艙操控 Anduril YFQ-44A「Fury」忠誠僚機無人機",
+     "summary": "F-22 飛行員首度在座艙內即時指揮 YFQ-44A「Fury」忠誠僚機無人機（原文已確認；Feedly 原連結開啟為 404，改用站上實際原文連結）",
+     "url": "https://www.soft4fun.net/tech/news/f22-controls-yfq44a-fury-cockpit.htm",
+     "topic": "軍事科技"
+    }
+   ]
+  },
+  {
+   "topic": "輸入法教學",
+   "items": [
+    {
+     "title": "微軟注音按 Shift 無法切換中英文怎麼辦",
+     "summary": "檢查輸入法、Caps Lock 與微軟注音切換鍵設定",
+     "url": "https://steachs.com/archives/147302",
+     "topic": "輸入法教學"
+    }
+   ]
+  },
+  {
+   "topic": "手機硬體／保養",
+   "items": [
+    {
+     "title": "iPhone Duo內螢幕保護貼不能貼！蘋果釋9招螢幕清潔與保養技巧",
+     "summary": "折疊內螢幕不可貼保護貼，並整理蘋果 9 招清潔保養技巧（原文已確認；Feedly 原連結開啟為 404，改用站上實際原文連結）",
+     "url": "https://mrmad.com.tw/iphone-duo-screen-care-tips",
+     "topic": "手機硬體／保養"
+    }
+   ]
+  },
+  {
+   "topic": "人物／輸入法",
+   "items": [
+    {
+     "title": "倉頡輸入法發明人朱邦復辭世，官網公告 12 月 25 日凌晨安詳離世",
+     "summary": "倉頡輸入法發明人朱邦復於 12 月 25 日凌晨辭世（未經原文確認，原文遇 Cloudflare 人機驗證，依 Feedly 摘要整理）",
+     "url": "https://www.inside.com.tw/article/41028-chu-bong-foo-obituary",
+     "topic": "人物／輸入法"
+    }
+   ]
+  },
+  {
+   "topic": "AI／額度",
+   "items": [
+    {
+     "title": "OpenAI Codex 聖誕節起連續重設用量額度，Tibo 稱接下來幾天可能每天重設",
+     "summary": "Codex／ChatGPT 聖誕假期連續重設用量額度，後續數日可能每日重設（未經原文確認，原文遇 Cloudflare 人機驗證，依 Feedly 摘要整理）",
+     "url": "https://www.inside.com.tw/article/41027-openai-codex-quota-reset",
+     "topic": "AI／額度"
+    },
+    {
+     "title": "Google Antigravity 聖誕夜重設 Gemini 額度，同步公布 2026 年度回顧，全年累計 304 次更新",
+     "summary": "聖誕夜重設 Gemini 額度並公布 2026 年度回顧，全年累計 304 次更新（未經原文確認，原文遇 Cloudflare 人機驗證，依 Feedly 摘要整理）",
+     "url": "https://www.inside.com.tw/article/41022-google-antigravity-gemini-quota-reset-2026-recap",
+     "topic": "AI／額度"
+    }
+   ]
+  },
+  {
+   "topic": "電腦評測",
+   "items": [
+    {
+     "title": "【iMac M6 評測】長時間使用後，開始理解一體式電腦的魅力",
+     "summary": "長時間使用 iMac M6 的評測，談一體式電腦與桌面空間",
+     "url": "https://www.inside.com.tw/article/41024-imac-m6-review",
+     "topic": "電腦評測"
+    }
+   ]
+  },
+  {
+   "topic": "網路工具／去背",
+   "items": [
+    {
+     "title": "Stayput：照片不上傳的免費去背工具，免註冊、無浮水印，支援 HEIC",
+     "summary": "瀏覽器本機處理的免費去背網頁工具，免註冊、無浮水印、無點數限制、照片不上傳、支援 HEIC，首次需下載約 50MB 模型快取後可離線使用；屬免費網頁工具、非可下載 APP／軟體，不列免費表，商用授權須自行確認（原文已確認）",
+     "url": "https://free.com.tw/stayput-remove-background/",
+     "topic": "網路工具／去背"
+    }
+   ]
+  },
+  {
+   "topic": "軟體教學",
+   "items": [
+    {
+     "title": "Word 圖片無法組成群組？先改文繞圖就能解決",
+     "summary": "圖片文繞圖為「與文字排列」時無法組成群組，需先改排版方式",
+     "url": "https://steachs.com/archives/147294",
+     "topic": "軟體教學"
+    }
+   ]
+  },
+  {
+   "topic": "網路服務／派對遊戲",
+   "items": [
+    {
+     "title": "年末聚會玩什麼？免費猜歌網站「耳熟能詳」與 Steam 配音遊戲 Dub Night Live 爆紅",
+     "summary": "年末聚會派對遊戲，含免費猜歌網站與 Steam 配音遊戲；免費細節未經原文確認，不列免費表（未經原文確認，原文遇 Cloudflare 人機驗證，依 Feedly 摘要整理）",
+     "url": "https://www.inside.com.tw/article/41023-party-games-ear-familiar-dub-night-live",
+     "topic": "網路服務／派對遊戲"
+    }
+   ]
+  },
+  {
+   "topic": "試算表教學",
+   "items": [
+    {
+     "title": "Excel 工作表受保護無法編輯？取消保護的方法",
+     "summary": "由「校閱」取消工作表保護，必要時輸入密碼",
+     "url": "https://steachs.com/archives/147278",
+     "topic": "試算表教學"
+    },
+    {
+     "title": "Excel 文字超出儲存格被擋住不顯示？4 種解法",
+     "summary": "長文字受右側儲存格內容阻擋，可調整欄寬、自動換行或清除鄰格內容",
+     "url": "https://steachs.com/archives/147269",
+     "topic": "試算表教學"
+    }
+   ]
+  },
+  {
+   "topic": "手機硬體傳聞",
+   "items": [
+    {
+     "title": "iPhone 20標準版迎3大驚喜！告別厚重機身，雙環設計首度現身",
+     "summary": "傳聞標準版改採更輕薄機身與雙環相機設計，未獲 Apple 官方證實（原文已確認；Feedly 原連結失效，改用站上實際原文連結）",
+     "url": "https://mrmad.com.tw/iphone-20-design-upgrades",
+     "topic": "手機硬體傳聞"
+    }
+   ]
+  },
+  {
+   "topic": "AI／開源工具",
+   "items": [
+    {
+     "title": "Google 開源 GNM 參數化人體模型，加入全身預覽版 GNM Body，支援 PyTorch 與 TensorFlow",
+     "summary": "Google 開源參數化 3D 人體模型，新增全身預覽版 GNM Body 並支援 PyTorch 與 TensorFlow（依 Feedly 摘要整理）",
+     "url": "https://www.inside.com.tw/article/41021-google-gnm-body-open-source",
+     "topic": "AI／開源工具"
+    },
+    {
+     "title": "AI 不再失憶！Google Cloud 開源 Knowledge Compiler，替 Claude Code 與 Gemini CLI 等 AI 代理人建立本機長期記憶庫",
+     "summary": "開源工具把文件整理成本機長期記憶，供 Claude Code、Gemini CLI 等 AI 程式代理人跨對話使用；免費下載細節未經原文確認，不列免費表（未經原文確認，原文遇 Cloudflare 人機驗證，依 Feedly 摘要整理）",
+     "url": "https://www.inside.com.tw/article/41020-google-cloud-knowledge-compiler",
+     "topic": "AI／開源工具"
+    }
+   ]
+  },
+  {
+   "topic": "串流音樂／服務比較",
+   "items": [
+    {
+     "title": "Apple Music Select 是什麼？iCloud+ 附的無廣告電台，和 Spotify、KKBOX 免費版差在哪",
+     "summary": "需付費 iCloud+ 才附無廣告電台，無獨立免費方案；與 Spotify／KKBOX 免費版差異在於無廣告但不能選歌、無歌詞與離線下載，不列免費表（原文已確認）",
+     "url": "https://free.com.tw/apple-music-select/",
+     "topic": "串流音樂／服務比較"
+    }
+   ]
+  }
+ ],
+ "free": [
+  {
+   "name": "CastNow Screen Share for IOS",
+   "platform": "iOS",
+   "feature": "P2P 即時串流螢幕畫面至瀏覽器",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/castnow-screen-share-for-ios-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Flipo",
+   "platform": "iOS",
+   "feature": "翻轉手機啟動專注時段的番茄工作法時鐘，面下開始、拿起暫停，標籤區分閱讀／寫作／備考並各自記住時間設定",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認；Feedly 原連結開啟為 410，改用站上實際原文連結）",
+   "url": "https://www.newmobilelife.com/2026/12/25/flipo-pomodoro-focus-timer-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "hinhorch",
+   "platform": "iOS",
+   "feature": "語音訊息、錄音、播客即時轉文字",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/hinhorch-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Just Bubble Level",
+   "platform": "iOS",
+   "feature": "即時測量水平與角度，氣泡置中顯示鎖定提示，立於邊緣量度 0 至 90 度俯仰與滾轉，可設定零點校準",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/25/just-bubble-level-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Just Shift Calendar",
+   "platform": "iOS",
+   "feature": "輪班循環日曆，設定一次循環排班與起始日期即可查看任何日期班次與休息日，含全屏今日班別、主畫面小工具與單日調班修正",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/25/just-shift-calendar-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Keepr",
+   "platform": "iOS",
+   "feature": "滑動整理相片庫，右滑保留、左滑列入待刪除、上滑加入最愛，含重複相片分類、歷年回憶、私密相片保險庫與節省空間追蹤",
+   "free_info": "終生版內購原價 US $9.99，限時免費領取（收費牆 Lifetime 顯示 $0），未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/keepr-video-photo-organizer-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "KITT Countdown Timer",
+   "platform": "iOS",
+   "feature": "復古掃描光柱倒數計時鐘，三列發光掃描段落隨秒跳動、最後十秒強度遞增，支援一鍵預設、暫停續計與最長 23:59:59 自訂時長",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/25/kitt-countdown-timer-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Match & Pop 4-in-1",
+   "platform": "iOS",
+   "feature": "幼兒四合一配對／學習遊戲",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認；Feedly 原連結開啟為 410，改用站上實際原文連結）",
+   "url": "https://www.newmobilelife.com/2026/12/26/match-pop-4-in-1-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Nokarvo",
+   "platform": "iOS",
+   "feature": "依實際可用份量換算商品真實單價比較",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認；Feedly 原連結失效，改用站上實際原文連結）",
+   "url": "https://www.newmobilelife.com/2026/12/26/nokarvo-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "PreCam",
+   "platform": "iOS",
+   "feature": "專業錄影相機，支援 4:3 畫幅、最高 4K HDR 60fps 與 Dolby Vision HDR，含最長 5 分鐘預錄、電影級防震與語音控制錄影",
+   "free_info": "原價 US $0.99，限時免費下載，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/25/precam-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Remind & Record",
+   "platform": "iOS",
+   "feature": "記錄每日待辦與習慣完成情況",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認；Feedly 原連結開啟為 410，改用站上實際原文連結）",
+   "url": "https://www.newmobilelife.com/2026/12/26/remind-record-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "ShotX",
+   "platform": "iOS",
+   "feature": "多軌影片快速剪輯與特效合成",
+   "free_info": "終生版內購原價 US $24.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/shotx-video-editor-maker-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Shut Up?!",
+   "platform": "iOS",
+   "feature": "即時統計對話發言佔比，避免一人獨攬話筒",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認；Feedly 原連結失效，改用站上實際原文連結）",
+   "url": "https://www.newmobilelife.com/2026/12/26/shut-up-talk-balance-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-3/"
+  },
+  {
+   "name": "TrackJump",
+   "platform": "iOS",
+   "feature": "自訂每首歌曲播放時長與開始位置，可選完整播放、15 秒至自訂時長自動切歌，含隨機不重複、淡出、睡眠計時器與播放清單管理",
+   "free_info": "App Store 原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/trackjump-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Weeekly",
+   "platform": "iOS",
+   "feature": "一頁看清整週行程安排的每週計劃工具",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/weeekly-planner-to-do-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Calico",
+   "platform": "PC",
+   "feature": "日常生活社群模擬遊戲，接手重建小鎮破舊的貓咪咖啡館，結交動物、佈置傢俱並製作糕點飲品出售",
+   "free_info": "Epic Games 限時免費領取，截止 1 月 1 日 00:00（香港／台灣時間），支援 Windows，未載原價（原文已確認；Feedly 原連結開啟為 410，改用站上實際原文連結）",
+   "url": "https://www.newmobilelife.com/2026/12/25/calico-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "CyberArena",
+   "platform": "PC",
+   "feature": "Steam 多人線上競技射擊遊戲",
+   "free_info": "Steam 限時免費領取、領取後永久擁有，12/29 轉付費（原文未載精確時刻與原價；原文已確認，Feedly 原連結開啟為 404，改用站上實際原文連結）",
+   "url": "https://mrmad.com.tw/steam-offers-cyberarena-free"
+  },
+  {
+   "name": "DEATHLOOP",
+   "platform": "PC",
+   "feature": "第一人稱動作遊戲，在不斷重複的一天內收集情報、探索路徑，逐步完成暗殺八名關鍵目標打破循環，含單人劇情與可選多人玩法",
+   "free_info": "Epic Games 限時免費領取，截止 12 月 27 日 00:00（香港／台灣時間），未載原價（原文已確認；Feedly 原連結開啟為 410，改用站上實際原文連結）",
+   "url": "https://www.newmobilelife.com/2026/12/26/deathloop-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Memoria",
+   "platform": "PC",
+   "feature": "跨越五百年的雙線點選冒險遊戲（PC／Mac，GOG）",
+   "free_info": "GOG 限時免費領取，截止 12 月 28 日 22:00（香港／台灣時間），未載原價（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/memoria-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "CloudShots",
+   "platform": "iOS／PC",
+   "feature": "iOS／Mac 截圖集中管理，可按內容搜尋",
+   "free_info": "終生版原價 US $69.99，限時免費兌換，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/screenshot-manager-cloudshots-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "WORLD NIGHT RIDE",
+   "platform": "PC／Android",
+   "feature": "基於台北、香港真實路面（OpenStreetMap 路線）開發的瀏覽器夜騎遊戲，桌面最佳",
+   "free_info": "免費遊玩、免註冊，非限時（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/world-night-ride-browser-game/"
+  }
+ ],
+ "notes": "午間連結驗證：17 篇中開啟原文查證 15 篇（科技 6 篇、免費候選 9 篇），13 篇確認為該篇文章。主權 AI 原連結開啟遇 Cloudflare 封鎖，依 Feedly 摘要整理並註明未經原文確認；DEATHLOOP 的 Dr.愛瘋版原連結 https://www.yipee.cc/archives/269874 開啟為找不到頁面，站內搜尋遇 Cloudflare 人機驗證未反覆處理、未找到實際原文，其免費資訊由免費資源網同遊戲原文交叉確認。不列 2 篇依列表判斷未開原文。\n晚間連結驗證：22 篇中開啟原文查證 15 篇（科技 10 篇、免費 5 篇），10 篇確認為該篇文章。Remind & Record（Feedly 原連結 https://www.newmobilelife.com/2026/12/26/remind-record-free/ ）與 Match & Pop 4-in-1（https://www.newmobilelife.com/2026/12/26/match-pop-4-in-1-free/ ）原連結開啟為 410 Gone，Nokarvo（https://www.newmobilelife.com/2026/12/26/nokarvo-free/ ）、Shut Up?!（https://www.newmobilelife.com/2026/12/26/shut-up-free/ ）、iPhone 20（https://mrmad.com.tw/iphone-20-standard-design-leaks ）原連結失效，CyberArena（https://mrmad.com.tw/steam-cyberarena-free ）、F-22（https://www.soft4fun.net/tech/news/f-22-anduril-yfq-44a-fury-loyal-wingman.htm ）、iPhone Duo（https://mrmad.com.tw/iphone-duo-inner-display-screen-protector-cleaning-tips ）原連結開啟為 404，皆已找到站上實際原文並開啟確認，累積檔改用實際原文連結；Stayput 原連結 https://free.com.tw/stayput/ 轉址至實際原文。INSIDE 5 篇遇 Cloudflare 人機驗證未能開啟，依摘要整理並註明未經原文確認。不列 1 篇依列表判斷未開原文，其餘依列表快速篩選整理。"
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feedly 3C科技每日整理</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101418;color:#e8edf2;font-family:system-ui,"Noto Sans TC",sans-serif;line-height:1.6}
+main{width:100%;max-width:1680px;margin:0 auto;padding:16px 20px 48px}
+h1{font-size:24px;margin:8px 0}h2{font-size:19px;color:#f2c94c;margin:28px 0 10px}
+.dates{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.dates button{background:#1c232b;color:#e8edf2;border:1px solid #39434f;border-radius:8px;padding:8px 14px;cursor:pointer;font-size:15px}
+.dates button.on{background:#f2c94c;color:#111;border-color:#f2c94c;font-weight:700}
+.conclusion{font-size:17px}.stats{color:#9fb0c0}
+table{width:100%;border-collapse:collapse;background:#161c23}
+th,td{border:1px solid #2b333e;padding:8px 10px;text-align:left;vertical-align:top;font-size:15px}
+th{background:#1f2731;color:#f2c94c}a{color:#7cc4ff;text-decoration:none}a:hover{text-decoration:underline}
+.notes{white-space:pre-wrap;color:#c8d3de;background:#161c23;border:1px solid #2b333e;padding:12px;border-radius:8px}
+@media(max-width:720px){main{padding:12px}table,thead,tbody,tr,td{display:block}thead{display:none}
+tr{border:1px solid #2b333e;margin-bottom:10px}td{border:none;padding:6px 10px}td:first-child{font-weight:700}}
+</style></head><body><main>
+<h1>Feedly 3C科技每日整理</h1>
+<div class="dates" id="dates"></div><div id="app">載入中…</div>
+</main><script>
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const techTable=items=>`<table><thead><tr><th style="width:23%">重點</th><th>摘要</th><th style="width:80px">連結</th></tr></thead><tbody>${
+ items.map(i=>`<tr><td>${esc(i.title)}</td><td>${esc(i.summary)}</td><td><a href="${esc(i.url)}" target="_blank" rel="noopener">原文</a></td></tr>`).join('')}</tbody></table>`;
+async function load(date){
+ document.querySelectorAll('.dates button').forEach(b=>b.classList.toggle('on',b.dataset.d===date));
+ const d=await (await fetch(`data/${date}.json`,{cache:'no-cache'})).json();
+ document.getElementById('app').innerHTML=
+  (d.conclusion?`<p class="conclusion">${esc(d.conclusion)}</p>`:'')+
+  `<p class="stats">${esc(d.date)}｜${esc(d.stats)}</p>`+
+  `<h2>科技重點</h2>${techTable(d.highlights)}`+
+  d.groups.map(g=>`<h2>${esc(g.topic)}</h2>${techTable(g.items)}`).join('')+
+  `<h2>免費APP／軟體</h2><table><thead><tr><th style="width:20%">名稱</th><th style="width:10%">平台</th><th>主要功能</th><th style="width:25%">免費資訊</th><th style="width:80px">連結</th></tr></thead><tbody>${
+   d.free.map(f=>`<tr><td>${esc(f.name)}</td><td>${esc(f.platform)}</td><td>${esc(f.feature)}</td><td>${esc(f.free_info)}</td><td><a href="${esc(f.url)}" target="_blank" rel="noopener">原文</a></td></tr>`).join('')}</tbody></table>`+
+  (d.notes?`<h2>備註</h2><div class="notes">${esc(d.notes)}</div>`:'');
+}
+(async()=>{const idx=await (await fetch('data/index.json',{cache:'no-cache'})).json();
+ document.getElementById('dates').innerHTML=idx.dates.map(d=>`<button data-d="${d}" onclick="load('${d}')">${d.slice(5)}</button>`).join('');
+ if(idx.dates.length)load(idx.dates[0]);})();
+</script></body></html>
