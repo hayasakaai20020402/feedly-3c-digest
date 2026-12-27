@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-27",
+ "conclusion": "今日重點在 AI 穿戴與開放模型追趕、iPhone 更新資安；免費表以 iOS 限免為主，PC 遊戲 UNBEATABLE 限免領取至 12/28 凌晨。",
+ "stats": "全天收集 48 篇（04:00／12:00／20:00 三批），科技重點／主題 18 則，免費APP／軟體 24 項（iOS 19、PC 5）",
+ "highlights": [
+  {
+   "title": "蘋果為何急著幫AirPods Pro裝相機？最新外型曝光揭開AI穿戴關鍵",
+   "summary": "外型曝光／傳聞性質（非蘋果官方發表）：耳機加相機主供視覺 AI 感知周遭、配合 Siri／Apple Intelligence，非拍照用途（原文已確認；Feedly 給定 URL 空白，改列站內同題實際 URL）",
+   "url": "https://mrmad.com.tw/airpods-pro-camera-design-leak",
+   "topic": "硬體與穿戴／AI"
+  },
+  {
+   "title": "筆電跑得動的開放模型，平均不到一年就追上頂尖 AI",
+   "summary": "Epoch AI 數據：400 億參數以下開放模型平均落後頂尖模型約 11.2 個月，寫程式落後約 5–7 個月、事實記憶落後約 28 個月（原文已確認；Feedly 給定 URL 404，改列站內同題實際 URL）",
+   "url": "https://www.soft4fun.net/tech/news/laptop-open-models-frontier-gap-epoch-ai.htm",
+   "topic": "AI"
+  },
+  {
+   "title": "iPhone更新有必要嗎？不點陌生連結仍恐遭駭，解析AI世代6大真相",
+   "summary": "AI 世代零點擊／網頁型攻擊使「不點陌生連結」不足，安全性更新應盡快安裝、舊機移除 iCloud（原文已確認；Feedly 給定 URL 空白，改列站內同題實際 URL）",
+   "url": "https://mrmad.com.tw/iphone-not-updating-security-risks",
+   "topic": "系統與平台更新／資安"
+  },
+  {
+   "title": "Cloudflare Workers AI 教學｜每天免費 10,000 Neurons，5 種實用 AI 應用與 API 範例",
+   "summary": "每日免費 10,000 Neurons 為免費方案額度，文章未提綁卡要求、超額需付費，可用於翻譯、改寫、摘要等應用與 API 串接（原文已確認；Feedly 給定 URL 跳首頁，改列站內文章實際 URL）",
+   "url": "https://www.inote.tw/cloudflare-workers-ai",
+   "topic": "AI／科技教學"
+  },
+  {
+   "title": "iOS 27.4 測試版現 App Store 下載 Live Activities 代碼　功能未確認隨正式版推出",
+   "summary": "iOS 27.4 測試版程式碼出現 App Store 下載 Live Activities 功能旗標，未來可能顯示下載進度並直接開啟 App，但仍在開發、未確認隨正式版推出（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/ios-27-4-app-store-live-activities/",
+   "topic": "系統與平台更新"
+  }
+ ],
+ "groups": [
+  {
+   "topic": "AI",
+   "items": [
+    {
+     "title": "阿里巴巴發佈 HappyShrimp 2.0 AI 音樂模型　可模仿歌聲與口音",
+     "summary": "HappyShrimp 2.0 可依參考錄音模仿演唱聲音、技巧與口音，生成最長 10 分鐘歌曲，支援中英韓等多語言；中國以外地區可免費試用（僅試用，不列免費表），收費計劃每月 5 美元起（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/27/alibaba-happyshrimp-ai-music-model/",
+     "topic": "AI"
+    },
+    {
+     "title": "Skydive 教學｜ChatGPT 即時操作電腦，Mac、Windows 權限與語音指令指南",
+     "summary": "ChatGPT 即時電腦操作功能，支援 Mac／Windows，需授權螢幕／操作權限、可隨時停止接手；方案額度依 ChatGPT 方案，非獨立免費工具，並提醒敏感畫面與隱私限制（原文已確認；Feedly 給定 URL 跳首頁，改列站內文章實際 URL）",
+     "url": "https://www.inote.tw/chatgpt-skydive",
+     "topic": "AI"
+    },
+    {
+     "title": "ChatGPT 陪孩子寫作業怎麼問？10 個只給提示、不給答案的用法",
+     "summary": "以「只給提示、不給答案」為原則的 10 個 ChatGPT 陪讀用法（數學、作文、英文、複習計畫等），強調家長陪同查證與不上傳個資（原文已確認）",
+     "url": "https://steachs.com/archives/85254",
+     "topic": "AI"
+    }
+   ]
+  },
+  {
+   "topic": "系統與平台更新",
+   "items": [
+    {
+     "title": "Windows 已保護您的電腦（SmartScreen）怎麼辦",
+     "summary": "SmartScreen 擋下無法辨識程式不代表一定有毒，確定為官方網站下載才可按「其他資訊」→「仍要執行」，來路不明檔案不要執行（原文已確認）",
+     "url": "https://steachs.com/archives/85233",
+     "topic": "系統與平台更新"
+    },
+    {
+     "title": "iPhone 暫時性共享相簿：聚會交換照片 30 天，不佔 iCloud 空間",
+     "summary": "iOS／iPadOS／macOS／visionOS 27 起的暫時性共享相簿保留 30 天、合計最多 5,000 個項目、不佔 iCloud 空間且不必開啟 iCloud 照片，並附 iPhone、Mac 與 iCloud.com 建立步驟（原文已確認）",
+     "url": "https://free.com.tw/iphone-temporary-shared-albums/",
+     "topic": "系統與平台更新"
+    }
+   ]
+  },
+  {
+   "topic": "產業動態",
+   "items": [
+    {
+     "title": "倉頡輸入法發明人朱邦復辭世　享壽 89 歲",
+     "summary": "倉頡輸入法發明人朱邦復於 2026-12-25 凌晨 3:55 辭世，享壽 89 歲，工作室未披露地點、死因與治喪安排（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/26/chu-bong-foo-cangjie-dies/",
+     "topic": "產業動態"
+    },
+    {
+     "title": "軍事科技｜Leonardo DRS發表cxMHR全數位雷達 鎖定無人機與飛彈防禦",
+     "summary": "Leonardo DRS 旗下 RADA 發表 cxMHR 全數位 C 波段 AESA 雷達，四面陣列 360 度覆蓋，官方稱對無人機偵測逾 90 公里、貨櫃化單車部署，已啟動初期生產（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/leonardo-drs-cxmhr.htm",
+     "topic": "產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "科技教學",
+   "items": [
+    {
+     "title": "找不到 MSVCP140.dll 無法開啟程式怎麼辦",
+     "summary": "缺 Visual C++ 可轉散發套件，至微軟官網下載 x64／x86 版安裝，勿從不明網站抓單一 DLL（原文已確認；Feedly 給定 URL 404，改列站內同題實際 URL）",
+     "url": "https://steachs.com/archives/85238",
+     "topic": "科技教學"
+    },
+    {
+     "title": "Excel 無法開啟：檔案格式或副檔名無效的解法",
+     "summary": "先確認副檔名與實際格式、重新下載，再用「開啟並修復」（原文已確認；Feedly 給定 URL 404，改列站內同題實際 URL）",
+     "url": "https://steachs.com/archives/85237",
+     "topic": "科技教學"
+    },
+    {
+     "title": "Excel 這個值不符合資料驗證限制？原因與解法",
+     "summary": "至「資料→資料驗證」查看規則，改輸入符合條件的值或修改／清除規則（原文已確認；Feedly 給定 URL 404，改列站內同題實際 URL）",
+     "url": "https://steachs.com/archives/85236",
+     "topic": "科技教學"
+    },
+    {
+     "title": "複製檔案出現「檔案太大，目的檔案系統無法容納」怎麼辦",
+     "summary": "FAT32 單檔上限 4 GB，備份後格式化為 exFAT／NTFS 或分割檔案（原文已確認；Feedly 給定 URL 404，改列站內同題實際 URL）",
+     "url": "https://steachs.com/archives/85235",
+     "topic": "科技教學"
+    },
+    {
+     "title": "Excel 無法貼上：複製與貼上區域大小不同的解法",
+     "summary": "貼上區域形狀與複製範圍不同、多重選取或合併儲存格會導致無法貼上，最快解法是只選貼上位置左上角一格再按 Ctrl+V（原文已確認）",
+     "url": "https://steachs.com/archives/85234",
+     "topic": "科技教學"
+    },
+    {
+     "title": "Swift｜UICollectionView 重排動畫導致點擊失效：Diffable Data Source 實測與解法",
+     "summary": "高頻重排動畫在舊版 iOS 會漏接點擊（iOS 18.6 模擬器 20 次點擊僅收到 5 次，停用動畫則 20 次全收到），解法為依 iOS 版本（26.0 為門檻）決定是否播放重排動畫、資料更新照常套用（原文已確認）",
+     "url": "https://www.inote.tw/uicollectionview-touch",
+     "topic": "科技教學"
+    }
+   ]
+  }
+ ],
+ "free": [
+  {
+   "name": "Centamo",
+   "platform": "iOS",
+   "feature": "開支／收入記錄、分類佔比、訂閱年費與收據掃描",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/27/centamo-spending-tracker-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "DayStations",
+   "platform": "iOS",
+   "feature": "三日聚焦視圖規劃日程與流程管理",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/daystations-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Drawing Board for Kids",
+   "platform": "iOS",
+   "feature": "兒童繪畫／填色，含三維海灘、畫紙與 50 張填色頁",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/27/drawing-board-for-kids-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "FrameTales",
+   "platform": "iOS",
+   "feature": "為相片加上精緻邊框、EXIF 相機資料與個人簽名，可批次處理並儲存預設",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/frametales-photo-frame-exif-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Greatest Common Factor",
+   "platform": "iOS",
+   "feature": "查詢因數、理解最大公因數並簡化分數的教學工具",
+   "free_info": "原價 US $0.99，限時免費下載，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/greatest-common-factor-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-3/"
+  },
+  {
+   "name": "Guard Ninja",
+   "platform": "iOS",
+   "feature": "手機防盜警報，守護行李、錢包及手提電腦等隨身物品",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/guard-ninja-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-4/"
+  },
+  {
+   "name": "Habit Tracker by Steve Habit",
+   "platform": "iOS",
+   "feature": "每日打卡養成習慣、戒除壞習慣並追蹤進度",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/habit-tracker-by-steve-habit-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Linelock",
+   "platform": "iOS",
+   "feature": "將相片圖像鎖定於紙頁四角，方便在真實紙張上臨摹描畫（Linelock: Drawing Projector）",
+   "free_info": "原價 US $79.99，終生版限時免費兌換，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/linelock-drawing-projector-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "LinkLab",
+   "platform": "iOS",
+   "feature": "跨 App 連結集中收藏、分類與搜尋，快速找回",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/27/linklab-save-share-qr-code-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Luxa RAW Pro Camera",
+   "platform": "iOS",
+   "feature": "自然質感 RAW 相機，提供豐富手動控制",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/luxa-raw-pro-camera-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Margin",
+   "platform": "iOS",
+   "feature": "找出近乎相同相片、螢幕錄影與重複檔案，顯示可釋放空間",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/27/margin-reclaim-your-space-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Minpick",
+   "platform": "iOS",
+   "feature": "依可用空檔時間，快速選定預先記錄的任務",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/27/minpick-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Mosquito Lamp & Night Light",
+   "platform": "iOS",
+   "feature": "全螢幕床邊夜燈、睡眠聲音與驅蚊音效播放器（iPhone／iPad）",
+   "free_info": "原價 US $0.99，現可免費下載（限時免費），未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/mosquito-lamp-night-light-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "PocketTok",
+   "platform": "iOS",
+   "feature": "儲存 YouTube／IG／Threads 等公開影片與照片貼文到個人資料庫觀看",
+   "free_info": "原價 US $49.99，終生版限時免費（快閃限免），未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/pockettok-%e5%84%b2%e5%ad%98%e5%bd%b1%e7%89%87-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Pro Alpha Fitness",
+   "platform": "iOS",
+   "feature": "記錄訓練組數、當日目標與休息計時的健身訓練管理（iPhone／Apple Watch，可離線訓練）",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/pro-alpha-fitness-gym-log-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "PureFrame",
+   "platform": "iOS",
+   "feature": "將相片與影片整理成動態拼貼畫廊，可配音樂或旁白",
+   "free_info": "原價 US $3.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/pureframe-photo-collage-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Radio GO",
+   "platform": "iOS",
+   "feature": "收聽全球四萬個 FM、AM 及網絡電台的收音機播放器",
+   "free_info": "原價 US $19.99，終生版限時免費兌換，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/radio-go-fm-live-radio-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Xinyu Mail",
+   "platform": "iOS",
+   "feature": "整合 iCloud、Gmail、Outlook 等多郵箱帳號於單一收件箱，支援離線搜尋",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/xinyu-mail-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Zones",
+   "platform": "iOS",
+   "feature": "將 Apple Watch／Apple Health 運動轉為五區心率洞察，掌握有氧訓練",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/27/zones-know-your-cardio-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Cloudflare Workers AI",
+   "platform": "PC",
+   "feature": "以 API／Playground 做翻譯、改寫、摘要等 AI 應用",
+   "free_info": "免費方案每日 10,000 Neurons，文章未提綁卡要求、超額需付費（原文已確認）",
+   "url": "https://www.inote.tw/cloudflare-workers-ai"
+  },
+  {
+   "name": "The Seven Enchantments",
+   "platform": "PC",
+   "feature": "心理恐怖遊戲",
+   "free_info": "Epic Games 限時免費，領取截止 2026-12-30 04:02（香港／台灣時間）（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/the-seven-enchantments-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Together After Dark",
+   "platform": "PC",
+   "feature": "最多 4 人結伴潛行闖黑暗森林的合作遊戲",
+   "free_info": "Epic Games 限時免費，領取截止 2027-01-02 11:03（香港／台灣時間）（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/26/together-after-dark-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-3/"
+  },
+  {
+   "name": "UNBEATABLE",
+   "platform": "PC",
+   "feature": "雙鍵操作的動畫風節奏冒險遊戲，組樂團開演唱會並躲避警察",
+   "free_info": "Epic Games 限時免費，領取截止 2026-12-28 00:00（香港／台灣時間），領取後永久保留（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/unbeatable-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "WORLD NIGHT RIDE（台灣夜騎）",
+   "platform": "PC",
+   "feature": "免下載、免註冊的瀏覽器 3D 夜騎遊戲，騎重機遊覽多座城市夜景（免費資源網稱 7 城、瘋先生稱 5 城）",
+   "free_info": "免費網頁遊戲，開網頁即可玩（原文已確認）",
+   "url": "https://free.com.tw/world-night-ride/"
+  }
+ ],
+ "notes": ""
+}
