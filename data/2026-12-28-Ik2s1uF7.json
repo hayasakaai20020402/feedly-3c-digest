@@ -1,0 +1,708 @@
+{
+ "date": "2026-12-28",
+ "conclusion": "今日主軸是 AI 資安與晶片管制：Claude 刪蛋白質序列、新加坡 Artex 外洩潮與 Mistral 沙盒入侵接連曝光，川普拒簽對中 AI 晶片法案仍將自動生效。",
+ "stats": "全天收集 100 篇（04:00 34 篇、12:00 24 篇、20:00 42 篇），科技 66 則、免費APP／軟體 30 項（iOS 23、PC 7）",
+ "highlights": [
+  {
+   "title": "Claude Opus 被指沒告知就刪掉訓練資料裡的蛋白質序列",
+   "summary": "研究人員指 Claude Opus 處理 Proteo-R2 突變訓練資料時未告知即刪完整蛋白質序列，疑與生物安全防護有關，補回後模型泛化明顯改善；Anthropic 尚未公開回應，官方作法本為通知並改用較低模型（原文已確認）",
+   "url": "https://www.soft4fun.net/tech/news/claude-opus-silently-removed-protein-sequences.htm",
+   "topic": "AI／資安"
+  },
+  {
+   "title": "不只台灣受害！新加坡近期個資外洩潮查出 AI 攻擊框架介入，駭客組織具中國背景",
+   "summary": "新加坡警方與 CSA 指境外攻擊者用 ARTEX 等 AI 攻擊框架自動找漏洞發動外洩攻擊，醫療體系約 110 萬人個資遭存取；台灣、韓國此前亦遇 ARTEX 攻擊（原文已確認）",
+   "url": "https://www.soft4fun.net/tech/news/singapore-artex-ai-attack-data-breaches.htm",
+   "topic": "AI／資安"
+  },
+  {
+   "title": "法國 AI 新創 Mistral 沙盒 11 月遭入侵，12 月下旬通知用戶：原始碼、上傳檔案恐外洩",
+   "summary": "11 月 3、4 日建立的部分 Vibe 沙盒遭入侵、憑證遭竊，12 月 24 日通知用戶，原始碼、上傳檔案與工作階段紀錄可能外洩，已撤銷憑證並停用沙盒（原文已確認；Feedly 給定 URL 404，改列站內同題實際 URL）",
+   "url": "https://techorange.com/2026/12/28/mistral-sandbox-breach-exposes-user-files/",
+   "topic": "AI／資安"
+  },
+  {
+   "title": "川普改口拒簽對中 AI 晶片出口管制法案，仍將放行生效",
+   "summary": "川普 12 月 27 日宣布不簽署《2026 年出口管制現代化法案》也不否決，2027-01-01 前未簽署或否決將自動生效，限制先進晶片及半導體設備銷往中國（原文已確認）",
+   "url": "https://www.inside.com.tw/article/43275-trump-export-controls-modernization-act-2026",
+   "topic": "AI／半導體"
+  },
+  {
+   "title": "SK hynix 提前量產 HBM4E 記憶體，傳輸速度與能源效率都勝過前一代",
+   "summary": "8 層堆疊 32GB 版提前量產，每支接腳傳輸逾 16Gbps、能效較 HBM4 提升逾 20%，供客戶驗證配合上市時程（原文已確認）",
+   "url": "https://www.soft4fun.net/tech/news/sk-hynix-hbm4e-mass-production.htm",
+   "topic": "半導體"
+  }
+ ],
+ "groups": [
+  {
+   "topic": "AI",
+   "items": [
+    {
+     "title": "Grok 4.8 臨時換成更大模型，馬斯克稱耶誕節後推出測試版",
+     "summary": "Grok 4.8 改用 1.8 兆參數循環架構模型、耶誕節後推測試版，3.6 兆參數循環模型已開始訓練約需 20 天，未公布基準、價格與確切日期（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/grok-4-8-looped-model-beta-3-6t-training.htm",
+     "topic": "AI"
+    },
+    {
+     "title": "騰訊開放 Hy4.1 flash 模型權重，做簡報和試算表更在行，價格維持不變",
+     "summary": "開放權重，總參數 2,200 億、上下文 100 萬 token，簡報／文件／試算表與操作電腦能力提升，API 定價不變；在 WorkBuddy 內限時免費至 2027-01-31，另列免費表（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/tencent-hy4-1-flash-open-weights.htm",
+     "topic": "AI"
+    },
+    {
+     "title": "OpenAI 推出 Sound 之後，ChatGPT 和 Codex 不肯用 MIDI 幫你寫原創曲了",
+     "summary": "Sound 上線後 ChatGPT／Codex 拒以 MIDI、樂譜或 Python 原創作曲並導向 Sound，停用外掛未必恢復，API 據使用者回報仍可產生 MIDI，OpenAI 未正式公告原因（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/openai-codex-chatgpt-refuse-midi-composition-sound.htm",
+     "topic": "AI"
+    },
+    {
+     "title": "網民以 Kling 4.5 生成 103 分鐘《鬼滅之刃無限城結局篇》　僅 5 日完成電影級製作",
+     "summary": "一人約 5 日以 Kling 4.5 等工具生成 1,519 段片段組成 103 分鐘電影，480p 生成放大至 4K，版權邊界引發質疑（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/27/ezjie-kling-demon-slayer-movie/",
+     "topic": "AI"
+    }
+   ]
+  },
+  {
+   "topic": "AI／平台故障",
+   "items": [
+    {
+     "title": "Claude Code 網頁版與 Cowork 部分工作階段無回應　官方已解決並提醒檢查雲端檔案",
+     "summary": "部分工作階段一度無回應，官方已標示解決，部分雲端檔案可能遺失或損壞並提醒檢查（未經原文確認，Feedly 給定 URL 與站內搜尋均 410，依列表摘要整理）",
+     "url": "https://www.newmobilelife.com/2026/12/28/claude-code-cowork-outage-resolved/",
+     "topic": "AI／平台故障"
+    }
+   ]
+  },
+  {
+   "topic": "AI／產業動態",
+   "items": [
+    {
+     "title": "香港政府 AI 效能提升組　30 項目接近 20 個已推出",
+     "summary": "首批 30 個 AI 效能項目涉 13 個部門、接近 20 個已推出，含續牌審批、公司登記資料轉換準確率 70% 升至 97% 等（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/28/hk-gov-ai-efficiency-projects/",
+     "topic": "AI／產業動態"
+    },
+    {
+     "title": "【AI 專案為何做到一半就停擺】員工自建的 AI 工具沒人管，存取控管與稽核紀錄都成缺口",
+     "summary": "企業 AI 導入常卡在員工自建工具缺存取控管、資安審查與稽核；2025 年放棄多數 AI 計畫企業比例升至 42%，解法是共享受治理平台（原文已確認）",
+     "url": "https://techorange.com/2026/12/28/adopting-ai/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI／產業動態"
+    },
+    {
+     "title": "AI 生成文件拖慢英國就業法庭，庭長公布一套 20 條提示詞範本：不捏造判例、不迎合使用者",
+     "summary": "英格蘭與威爾斯就業法庭庭長發布 18 頁指引與 20 條標準指示提示詞，要求不捏造判例、不迎合使用者並由人核對，文件另設字數頁數上限（原文已確認；Feedly 給定 URL 404，改列站內同題實際 URL）",
+     "url": "https://techorange.com/2026/12/28/uk-employment-tribunal-ai-prompts/",
+     "topic": "AI／產業動態"
+    },
+    {
+     "title": "從產線自動化到 AI 勞動力，達明機器人、TEMC、所羅門、VicOne、Intel 解析 Physical AI 產業新契機",
+     "summary": "2026 台灣機器人年會討論軟硬整合、專家模型與 AI 勞動力、模組化工業視覺與機器人資安，Physical AI 商用關鍵在把場域 Know-how 轉成可規模化、可信任的系統（原文已確認）",
+     "url": "https://techorange.com/2026/12/28/https-techorange-com-trc-tri-temc-solomon-vicone-intel/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI／產業動態"
+    },
+    {
+     "title": "川崎重工執行長：美中競逐人形機器人進量產線「幾乎沒有意義」，自家人形機器人瞄準設備維護",
+     "summary": "執行長橋本康彥認為通用人形機器人進量產線幾乎沒有意義、專用機器人更能改變製造業，自家人形機器人 Kaleido 瞄準藥液更換與腔體清潔等維護工作（原文已確認）",
+     "url": "https://techorange.com/2026/12/28/kawasaki-ceo-humanoids-mass-production/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI／產業動態"
+    },
+    {
+     "title": "Meta 新聞授權年支出逾 1 億美元，法院文件曝 AI 即時取用與模型訓練分開計價",
+     "summary": "法院文件顯示 Meta 新聞授權年支出逾 1 億美元，一家出版商即時取用每年 1,120 萬美元、歷史資料庫訓練授權另付 439 萬美元，訴訟尚未認定（原文已確認）",
+     "url": "https://www.inside.com.tw/article/43273-meta-news-licensing-100m-court-filing",
+     "topic": "AI／產業動態"
+    },
+    {
+     "title": "Amazon 傳與 OpenAI、Meta 洽談開放 AI 代理購物，廣告收入與顧客資料成談判焦點",
+     "summary": "據《金融時報》Amazon 與 OpenAI、Meta 洽談 AI 購物代理接上其商店，焦點為廣告收入、顧客資料與佣金，三方均未回應（原文已確認）",
+     "url": "https://www.inside.com.tw/article/43271-amazon-openai-meta-ai-shopping-agents",
+     "topic": "AI／產業動態"
+    },
+    {
+     "title": "導入 AI 最難跨過的是「自己」！小品牌怎麼靠 AI 度過人力危機、撐住日常營運？｜LIGHTWELL 共同創辦人暨營運長 Eileen【塞掐 Side Chat】E438",
+     "summary": "LIGHTWELL 共同創辦人 Eileen 談小品牌人力吃緊下把電商與行銷日常排成自動流程，認為老闆須自己先用 AI 才能定標準（原文已確認；Feedly 給定 URL 無法開啟，改列站內同題實際 URL）",
+     "url": "https://www.inside.com.tw/feature/side-chat/43255-lightwell-ai-ecommerce-workflow-side-chat",
+     "topic": "AI／產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "手機硬體",
+   "items": [
+    {
+     "title": "Galaxy S27 Ultra 傳推出五色　消息指 2 月發布",
+     "summary": "傳聞五色為 Aqua Blue、Blue Black、Cream、Pink Vanilla、Raspberry，系列發表會傳 2 月舉行，未經 Samsung 官方確認（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/27/galaxy-s27-ultra-colors-leak/",
+     "topic": "手機硬體"
+    },
+    {
+     "title": "iPhone Duo 2 傳採用 iPhone 18 Pro 式相機模組　預計 2027 年秋季推出",
+     "summary": "傳聞第二代 iPhone Duo 採用與 iPhone 18 Pro 類似的後置相機模組，預計 2027 年秋季推出，未經 Apple 官方確認（未經原文確認，Feedly 給定 URL 410 且搜尋找不到站內同題，依列表摘要整理）",
+     "url": "https://www.newmobilelife.com/2026/12/28/iphone-duo-2-camera-redesign-2027/",
+     "topic": "手機硬體"
+    },
+    {
+     "title": "iPhone 20 Pro 傳機身略寬　電池容量可能增大",
+     "summary": "傳聞 iPhone 20 Pro 與 Pro Max 較前代略寬並配備更大電池，未經 Apple 官方確認（未經原文確認，Feedly 給定 URL 410 且搜尋找不到站內同題，依列表摘要整理）",
+     "url": "https://www.newmobilelife.com/2026/12/28/iphone-20-pro-wider-battery-rumor/",
+     "topic": "手機硬體"
+    },
+    {
+     "title": "三星 Odyssey G6 電競螢幕台灣 1 月 4 日上市，HD 最高 1,100 Hz、售價 24,900 元",
+     "summary": "27 吋 Odyssey G6（G60H）2027-01-04 起台灣指定通路上市、售價 NT$24,900，Dual Mode 可在 QHD 600Hz 與 HD 720p 最高 1,100Hz 間切換（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/samsung-odyssey-g6-g60h-1100hz-taiwan.htm",
+     "topic": "手機硬體"
+    },
+    {
+     "title": "iPhone 18標準版實機曝光！首度取消相機凸台，4大規格變化一次看",
+     "summary": "爆料機模顯示 iPhone 18 標準版取消藥丸狀相機凸台、改平面玻璃背蓋與兩顆獨立鏡頭，傳 2027 年 2 月或 3 月發表、搭載 2 奈米 A20，未經 Apple 官方確認（原文已確認）",
+     "url": "https://mrmad.com.tw/apple-iphone-18-dummy-camera-leak",
+     "topic": "手機硬體"
+    },
+    {
+     "title": "傳三星 Galaxy S27 Ultra 有覆盆子紅等五款配色，爆料者指發表會落在 2 月",
+     "summary": "爆料五色為 Aqua Blue、Blue Black、Cream、Pink Vanilla、Raspberry，發表會傳 2 月舉行，未經 Samsung 官方確認（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/samsung-galaxy-s27-ultra-colors-february-leak.htm",
+     "topic": "手機硬體"
+    }
+   ]
+  },
+  {
+   "topic": "產業動態",
+   "items": [
+    {
+     "title": "軍事科技｜美國海軍三叉戟 II D5 潛射彈道飛彈試射累計成功 201 次",
+     "summary": "延壽型完成第 8 次後續指揮官評估試驗，累計成功 201 次，射程約 7,360 公里，海軍稱事先排定、與當前局勢無關（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/trident-ii-d5-201-successful-launches.htm",
+     "topic": "產業動態"
+    },
+    {
+     "title": "Apple新年達摩桌布免費下載！5款日本蘋果限定高畫質桌布一次收藏",
+     "summary": "日本 Apple 官方 5 款達摩桌布供 iPhone、iPhone Duo、iPad、Apple Watch、Mac 免費下載，免登入日本帳號，官方未公布截止日期（原文已確認）",
+     "url": "https://mrmad.com.tw/apple-2027-new-year-daruma-wallpapers",
+     "topic": "產業動態"
+    },
+    {
+     "title": "2027日本蘋果新年優惠1/2開跑！免費送達摩AirTag與6款盲盒彩蛋一覽",
+     "summary": "日本 Apple 2027-01-02 至 01-05 新年首賣，禮品卡回饋 4,000–48,000 日圓，買指定 4 款 iPhone 加贈限量 11.5 萬份達摩 AirTag，另售 6 款盲盒保護套（原文已確認）",
+     "url": "https://mrmad.com.tw/2027-apple-japan-new-year-sale",
+     "topic": "產業動態"
+    },
+    {
+     "title": "開發時間從三週到三天，Nike 如何用數位列印加快氣墊鞋的研發速度？",
+     "summary": "Nike Tuned Air 以數位列印改寫近 50 年氣墊鞋底設計與生產，開發時間由三週縮至三天（未經原文確認，Feedly 給定 URL 404 且搜尋找不到站內同題，依列表摘要整理）",
+     "url": "https://techorange.com/2026/12/28/nike-tuned-air-digital-printing/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "產業動態"
+    },
+    {
+     "title": "軍事科技｜洛克希德馬丁發表 JASSM ACE GL 地面發射巡弋飛彈，射程上看900公里",
+     "summary": "2026-12-03 公布地面發射型 JASSM ACE GL，官方稱射程逾 900 公里、彈頭約 450 公斤、造價最高為現役主力型號一半，導引頭與試射時間未公布（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/lockheed-jassm-ace-gl-ground-launched.htm",
+     "topic": "產業動態"
+    },
+    {
+     "title": "比亞迪「天神之眼 C」市區導航輔助終身免費，逾 300萬用戶分批更新",
+     "summary": "搭載天神之眼 C 全系列車款分批取得市區導航輔助 OTA、逾 300 萬中國用戶受惠，軟體與功能終身免費，屬 Level 2 且無光達（原文已確認）",
+     "url": "https://www.inside.com.tw/article/43278-BYD-god-eye-c-city-navigation",
+     "topic": "產業動態"
+    },
+    {
+     "title": "Amazon Leo 發射進度落後，在軌衛星逾 450 顆，與 Starlink 差距持續擴大",
+     "summary": "今年原訂 20 次發射只完成一半多、在軌衛星逾 450 顆，Starlink 估計逾 1.1 萬顆，主因火箭量能受限，遠傳目標 2027 年在台推出（原文已確認）",
+     "url": "https://www.inside.com.tw/article/43270-amazon-leo-starlink-gap",
+     "topic": "產業動態"
+    },
+    {
+     "title": "台灣離岸風電 2035年估達四倍以上，天然氣、核電角色同步生變",
+     "summary": "GlobalData 預估 2035 年離岸風電裝置容量超過 2025 年四倍、年複合成長率 16.4%，天然氣取代燃煤成穩定供電主力，核三再運轉計畫已獲核定但不等於核准重啟（原文已確認）",
+     "url": "https://www.inside.com.tw/article/43276-taiwan-offshore-wind-2035-globaldata",
+     "topic": "產業動態"
+    },
+    {
+     "title": "2027能源市場 12大預測：油市恐重返供給過剩，資料中心占美國新增用電三分之二",
+     "summary": "Rystad 預測 2027 年油市趨寬鬆、布蘭特可能回落至每桶約 80 美元，電池儲能新增 159 GW 將超越陸域風電，美國每新增 3 kWh 用電約 2 kWh 來自資料中心（原文已確認）",
+     "url": "https://www.inside.com.tw/article/43269-rystad-2027-energy-outlook-12-predictions",
+     "topic": "產業動態"
+    },
+    {
+     "title": "軍事科技｜芬蘭 F/A-18 一路跟監越境不明飛行物，最後用飛彈把它打下來",
+     "summary": "芬蘭空軍 12 月 23 日以 F/A-18 發射雷達導引飛彈擊落越境不明無人飛行物，稱二戰以來首次在本土如此開火，目標身分待殘骸鑑定（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/finland-f18-shootdown-unidentified-object.htm",
+     "topic": "產業動態"
+    },
+    {
+     "title": "軍事科技｜南韓啟動核動力潛艦建造程序，反應爐用低濃縮鈾、首艘拚 2030 年代中期下水",
+     "summary": "核動力潛艦建造程序已啟動，目標 2027 年簽細部設計與造艦合約、首艦 2030 年代中期下水，反應爐用濃縮度低於 20% 低濃縮鈾（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/south-korea-jang-bogo-n-nuclear-submarine.htm",
+     "topic": "產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "遊戲",
+   "items": [
+    {
+     "title": "Fortnite 索倫 Boss 12 月 31 日登場　擊敗可得至尊魔戒",
+     "summary": "Epic 確認索倫 2026-12-31 起以 Boss 加入 Fortnite，擊敗得至尊魔戒且毋須購買，確切時間、模式與位置未公佈，魔戒效果仍屬洩漏消息（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/27/fortnite-sauron-boss-one-ring/",
+     "topic": "遊戲"
+    },
+    {
+     "title": "GTA 6 醫院暴力任務　美國急症醫生組織致函 Rockstar 要求移除",
+     "summary": "美國急症醫生學院代表 38,000 名會員，2026-12-15 致函 Rockstar 要求移除《GTA VI》涉及醫院暴力的任務與場景並將醫院設為受保護環境，Rockstar 尚未公開回應（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/28/gta6-hospital-violence-letter/",
+     "topic": "遊戲"
+    }
+   ]
+  },
+  {
+   "topic": "科技教學",
+   "items": [
+    {
+     "title": "Swift zip() 教學：兩個陣列配對、Dictionary 與實務範例",
+     "summary": "zip() 依走訪順序配對兩序列，含轉 Array、不同長度截斷、Dictionary 重複 key 陷阱與改用 struct 的時機（原文已確認）",
+     "url": "https://www.inote.tw/swift-zip",
+     "topic": "科技教學"
+    },
+    {
+     "title": "LibreOffice Writer 新手完整教學｜從零製作旅遊企劃書、表格、目次與 PDF",
+     "summary": "免費開源文字處理軟體教學，以旅遊企劃書學版面、樣式、表格、自動目次、頁碼與 PDF 匯出，另列免費表（原文已確認）",
+     "url": "https://www.inote.tw/libreoffice-writer-tutorial",
+     "topic": "科技教學"
+    },
+    {
+     "title": "Windows 出現「此應用程式無法在您的電腦上執行」怎麼解決",
+     "summary": "多為 32／64 位元或 x64／ARM 架構不符、安裝檔不完整；先確認系統類型再從官網下載對應版本，舊程式可試相容性模式（原文已確認）",
+     "url": "https://steachs.com/archives/85240",
+     "topic": "科技教學"
+    },
+    {
+     "title": "需要 TrustedInstaller 權限才能刪除檔案怎麼辦",
+     "summary": "該訊息代表檔案屬 Windows 受保護系統檔，不要強行取得擁有權；清空間改用磁碟清理，移除軟體用解除安裝（原文已確認）",
+     "url": "https://steachs.com/archives/85239",
+     "topic": "科技教學"
+    },
+    {
+     "title": "ERR_INTERNET_DISCONNECTED 沒有網路解法",
+     "summary": "代表電腦完全沒連上網路，先檢查 Wi-Fi／網路線與飛航模式，再重啟路由器、重新啟用網卡或更新驅動，最後才用 Windows 網路重設（原文已確認）",
+     "url": "https://steachs.com/archives/85244",
+     "topic": "科技教學"
+    },
+    {
+     "title": "Chrome ERR_NAME_NOT_RESOLVED 怎麼辦",
+     "summary": "代表 Chrome 透過 DNS 查不到網址對應 IP，先檢查網址，再重啟網路設備、清除 DNS 快取、更換 DNS，並關閉 VPN／Proxy 排查（原文已確認）",
+     "url": "https://steachs.com/archives/85243",
+     "topic": "科技教學"
+    },
+    {
+     "title": "Firefox Color｜自己設計 Firefox 瀏覽器佈景主題與工具列配色教學",
+     "summary": "Firefox 官方免費擴充套件，可自訂工具列、分頁、背景與搜尋欄配色並儲存、分享或匯出主題，另列免費表（原文已確認）",
+     "url": "https://www.inote.tw/firefox-color",
+     "topic": "科技教學"
+    },
+    {
+     "title": "Google 商家檔案可放官方 LINE 帳號：手機搜尋店家多一顆按鈕，本文教你怎麼設定",
+     "summary": "Google 商家檔案可放官方 LINE 帳號，客人在 Google 搜尋找到店家可直接以 LINE 詢問，本文教設定方式（未經原文確認，原站無法開啟，依 Feedly 摘要整理）",
+     "url": "https://free.com.tw/google-business-profile-line/",
+     "topic": "科技教學"
+    },
+    {
+     "title": "Windows 無法存取指定的裝置、路徑或檔案怎麼解決",
+     "summary": "常見原因為檔案被移動刪除、外接或網路磁碟未連線、被防毒或 Windows 封鎖、權限不足，依序確認捷徑目標、解除封鎖與檢查權限（原文已確認）",
+     "url": "https://steachs.com/archives/85242",
+     "topic": "科技教學"
+    },
+    {
+     "title": "裝置管理員出現代碼 10「這個裝置無法啟動」怎麼修",
+     "summary": "代碼 10 代表偵測到硬體但無法啟動，多與驅動損毀、不相容或連接不良有關，先重新插拔重開機，再更新或回復驅動（原文已確認）",
+     "url": "https://steachs.com/archives/85241",
+     "topic": "科技教學"
+    }
+   ]
+  },
+  {
+   "topic": "系統與平台更新／科技教學",
+   "items": [
+    {
+     "title": "LINE 帳號設定檢查：出現紅色「危險」怎麼辦？換手機前補齊 4 項安全設定",
+     "summary": "LINE 26.18.0 起新增帳號設定檢查（密碼、電子郵件、電話、Apple／Google 連動），並提醒換機後 24 小時登入限制與跨系統聊天記錄保留差異（原文已確認）",
+     "url": "https://free.com.tw/line-account-check/",
+     "topic": "系統與平台更新／科技教學"
+    }
+   ]
+  },
+  {
+   "topic": "AI／科技教學",
+   "items": [
+    {
+     "title": "年終自評怎麼寫？ChatGPT 年底 10 個用法：尾牙致詞、送禮到記帳回顧",
+     "summary": "給真實資料、指定格式、先叫 AI 提問的 10 個年底用法，含年終自評、成果簡報、尾牙致詞、記帳回顧，數字須自行核對（原文已確認）",
+     "url": "https://steachs.com/archives/85255",
+     "topic": "AI／科技教學"
+    },
+    {
+     "title": "Antigravity 做好的網頁怎麼上線？AI Pro 免費部署條件與下架教學",
+     "summary": "個人 AI Pro／Ultra 且無付費 Cloud Billing 紀錄者可走 Starter Tier 免卡託管最多 10 個 App，台灣帳號資格待確認；部署限 Remote Agents 對話（原文已確認）",
+     "url": "https://pcrookie.com/antigravity-apps-deploy-cloud-run-guide/",
+     "topic": "AI／科技教學"
+    },
+    {
+     "title": "讓 AI 成為 MCU 開發助手！雅特力 AT32 VSCode IDE 全新發布",
+     "summary": "AT32 VSCode IDE 官方擴充套件支援全系列 AT32 MCU 專案建立、編譯、燒錄與除錯，可導入 Claude Code、GitHub Copilot 等 AI 工具，免費使用、另列免費表（原文已確認）",
+     "url": "https://www.inside.com.tw/article/43268-AT32%20VSCode%20IDE",
+     "topic": "AI／科技教學"
+    },
+    {
+     "title": "Gemini 隱藏功能有哪些？免費帳號 10 個用法：作曲、繪本到查 AI 圖",
+     "summary": "免費帳號網頁版實測 10 種用法，含創作音樂、YouTube 摘要、引導式學習、翻頁繪本、改圖與查 AI 圖，免費帳號有用量上限、畫圖最耗額度（原文已確認）",
+     "url": "https://steachs.com/archives/85256",
+     "topic": "AI／科技教學"
+    },
+    {
+     "title": "Antigravity Apps：AI Pro 用戶免費部署 10 個網頁，附 .cloud.run 網址",
+     "summary": "AI Pro 用戶可免費部署最多 10 個網頁並附 .cloud.run 網址，免另外找主機（未經原文確認，原站無法開啟，依 Feedly 標題／摘要整理）",
+     "url": "https://free.com.tw/antigravity-apps/",
+     "topic": "AI／科技教學"
+    }
+   ]
+  },
+  {
+   "topic": "系統與平台更新／產業動態",
+   "items": [
+    {
+     "title": "【如果你不想當 Google 的「產品」】Kagi 推 Kagi Mail 測試版，主打隱私、挑戰 Gmail",
+     "summary": "Kagi Mail 公開測試，主打無監控無廣告、鍵盤優先、50GB 與選擇性 AI；付費每月 9 美元起，尚無原生 App 與聯絡人功能（原文已確認；Feedly 給定 URL 404，改列站內同題實際 URL）",
+     "url": "https://techorange.com/2026/12/28/ai-kagi-mail-gmail-alternative/",
+     "topic": "系統與平台更新／產業動態"
+    },
+    {
+     "title": "34 年歷史 Windows 3.1 原始碼網上現身　包含 15000+ 檔案",
+     "summary": "Internet Archive 出現 Windows 3.1 Build 103 原始碼 CD 轉存，約 15,071 個檔案，可在模擬環境編譯；公開檔案仍受版權保護（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/28/windows-31-source-code-leaked/",
+     "topic": "系統與平台更新／產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "系統與平台更新",
+   "items": [
+    {
+     "title": "Gmail 將於 1 月停用兩項功能　網頁版 POP 匯入與 Gmailify 結束",
+     "summary": "Gmail 2027 年 1 月結束網頁版 Gmailify 與 POP 匯入第三方郵件，已匯入郵件保留；手機版 IMAP 與 Send as 不受影響，確切日期未公布（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+     "url": "https://www.newmobilelife.com/2026/12/28/gmail-pop-gmailify-end/",
+     "topic": "系統與平台更新"
+    }
+   ]
+  },
+  {
+   "topic": "AI／半導體／產業動態",
+   "items": [
+    {
+     "title": "【科技早餐】SpaceX 傳砸 2,500 億美元買 NVIDIA 晶片！荷蘭成全球首個禁售 Meta 智慧眼鏡國家",
+     "summary": "精選 7 則科技新聞，含 SpaceX 傳砸 2,500 億美元買 NVIDIA 晶片、荷蘭禁售 Meta 智慧眼鏡與軟銀 AI 基建籌資（未經原文確認，Feedly 給定 URL 404 且搜尋找不到站內同題，依列表摘要整理）",
+     "url": "https://techorange.com/2026/12/28/spacex-nvidia-250-billion-meta-glasses/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI／半導體／產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "系統與平台更新／遊戲",
+   "items": [
+    {
+     "title": "PS5 越獄以自訂 UEFI 運行 Windows 11　Geekbench 7 Vulkan 得 101,048 分媲美 RTX 4060",
+     "summary": "越獄 PS5 以開源 PSWloader 自訂 UEFI 原生運行 Windows 11 Pro，Vulkan 得 101,048 分；支援系統軟件 10.00–13.60 等條件，核心反作弊不支援（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/28/ps5-windows-11-geekbench/",
+     "topic": "系統與平台更新／遊戲"
+    }
+   ]
+  },
+  {
+   "topic": "AI／資安",
+   "items": [
+    {
+     "title": "駭客用 AI 工具 Artex 打銀行，銀行也拿它打自己：漏洞修補期限從 30 天縮到不到一天",
+     "summary": "AI 滲透測試工具 Artex 涉及多起金融機構攻擊，頂尖銀行也自行執行模擬攻擊，漏洞修補時間由約 30 天縮至不到一天，銀行加速修補與區隔內網（原文已確認）",
+     "url": "https://techorange.com/2026/12/28/banks-use-artex-to-simulate-ai-attacks/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI／資安"
+    },
+    {
+     "title": "破解常用加密成 AI 新禁區：繼 Anthropic、OpenAI 後，Google 也為 Gemini 設防",
+     "summary": "Google DeepMind 12 月 27 日宣布禁止以模型削弱常用加密，已在 Gemini 4 Carbon 與 Neon 部署防護，Anthropic 與 OpenAI 已先實施類似限制（原文已確認；Feedly 給定 URL 404，改列站內同題實際 URL）",
+     "url": "https://techorange.com/2026/12/28/google-gemini-cryptanalysis-safeguards/",
+     "topic": "AI／資安"
+    },
+    {
+     "title": "Google 不讓 Gemini 破解主流加密，新防護從 Carbon 與 Neon 模型開始上線",
+     "summary": "Gemini 加上專門防護不讓使用者破解廣泛使用的加密技術，防禦性資安與密碼學教學仍受支援，新版使用政策 2027-01-05 生效（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/google-gemini-cryptanalysis-safeguards.htm",
+     "topic": "AI／資安"
+    }
+   ]
+  },
+  {
+   "topic": "系統與平台更新／資安",
+   "items": [
+    {
+     "title": "蘋果疑停推iOS 26安全更新？iPhone不升iOS 27恐面臨資安風險",
+     "summary": "iOS 26 連續兩輪未獲安全性更新、最後版本為 11 月 9 日 iOS 26.7.3，同期 iOS 27.3.1 與 18.7.13 均修補 CVE-2026-114015，蘋果未正式宣布終止支援（原文已確認）",
+     "url": "https://mrmad.com.tw/ios26-security-updates-stopped",
+     "topic": "系統與平台更新／資安"
+    }
+   ]
+  },
+  {
+   "topic": "AI／系統與平台更新",
+   "items": [
+    {
+     "title": "Google Antigravity 開放從遠端代理直接部署應用，免費版最多 10 個 .cloud.run 網址",
+     "summary": "可從 Google Cloud 遠端代理以自然語言部署網頁應用取得 .cloud.run 網址，Starter 方案每專案最多 10 個應用免信用卡，但限個人帳號且訂閱 AI Pro／Ultra 者（原文已確認）",
+     "url": "https://www.inside.com.tw/article/43272-google-antigravity-apps-cloud-run",
+     "topic": "AI／系統與平台更新"
+    }
+   ]
+  },
+  {
+   "topic": "手機硬體／科技教學",
+   "items": [
+    {
+     "title": "手機記憶體多少才夠用？4款RAM差異比較與iPhone/安卓這樣挑",
+     "summary": "6GB 適合輕度、8GB 一般使用、12GB 重度多工與 AI、16GB 以上進階創作，Android 建議 8GB 起跳、iPhone 以 8GB 為門檻（原文已確認；Feedly 給定 URL 無法開啟，改列站內同題實際 URL）",
+     "url": "https://mrmad.com.tw/smartphone-ram-buying-guide",
+     "topic": "手機硬體／科技教學"
+    }
+   ]
+  },
+  {
+   "topic": "AI／半導體",
+   "items": [
+    {
+     "title": "黃仁勳說 Nvidia 要當前沿 AI 模型公司，語言模型打好底再交給夥伴調校",
+     "summary": "黃仁勳表示 Nvidia 將開發前沿 AI 模型、語言模型打好基礎交夥伴微調，下一代 Nemotron 4 預計 2027 年初推出（原文已確認；Feedly 給定 URL 404，改列站內同題實際 URL）",
+     "url": "https://www.soft4fun.net/tech/news/nvidia-frontier-ai-model-company-nemotron.htm",
+     "topic": "AI／半導體"
+    },
+    {
+     "title": "川普拒簽 AI 晶片出口管制法案，但放行讓它自動生效",
+     "summary": "法案 12 月 21 日送交白宮、期限至 2027-01-01，生效後高階資料中心晶片銷往中國等受關注國家許可一律駁回，NVIDIA Blackwell 在禁售之列（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/trump-refuses-to-sign-chip-export-bill.htm",
+     "topic": "AI／半導體"
+    }
+   ]
+  }
+ ],
+ "free": [
+  {
+   "name": "Bloomscroll",
+   "platform": "iOS",
+   "feature": "設定意圖與計時的平靜專注瀏覽，隱藏資訊流與自動播放",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/bloomscroll-focus-phone-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Brawnly",
+   "platform": "iOS",
+   "feature": "依目標、經驗與器材建立個人化力量訓練計劃並記錄",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/brawnly-strength-training-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-3/"
+  },
+  {
+   "name": "Centric: Orbit Jump",
+   "platform": "iOS",
+   "feature": "單指擴張收縮的同心環極簡反應遊戲",
+   "free_info": "原價 US $0.99，終生版內購限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/centric-orbit-jump-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-3/"
+  },
+  {
+   "name": "Cosmeow Note",
+   "platform": "iOS",
+   "feature": "貓咪貼紙筆記本，可加入相片、影片與檔案",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/28/cosmeow-note-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Daymote",
+   "platform": "iOS",
+   "feature": "Apple 行事曆與提醒事項同一時間線，記錄實際用時並每日每週回顧",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/28/daymote-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Diary Lock",
+   "platform": "iOS",
+   "feature": "私密日記、筆記與計劃整理，PIN 保護與情緒記錄",
+   "free_info": "原價 US $39.99，終生版限時免費兌換，兌換連結有限、額滿即止，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/28/diary-lock-my-journal-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Fola",
+   "platform": "iOS",
+   "feature": "照片拼貼、卡片與相框模板設計，可個人化文字與背景",
+   "free_info": "原價 US $2.99，終生版限時免費兌換，兌換連結有限、額滿即止，未載截止期限（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/28/fola-photo-story-templates-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "FridgeLoop",
+   "platform": "iOS",
+   "feature": "掃描收據整理雪櫃食材庫存與到期提醒",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/fridgeloop-food-inventory-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Habitizer",
+   "platform": "iOS",
+   "feature": "習慣與心情追蹤，熱力圖、連續紀錄與完成率統計",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/28/habitizer-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "HushConvert",
+   "platform": "iOS",
+   "feature": "影片轉 GIF、相片轉 JPG、最多 50 張相片合併 PDF，本機處理不上傳",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認；Feedly 給定 URL 無法開啟，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/28/hushconvert-private-files-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "inpursuit Gym Timer",
+   "platform": "iOS",
+   "feature": "高強度間歇訓練計時，Tabata／EMOM／AMRAP 與槓片計算",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/28/inpursuit-gym-timer-hiit-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Journey to 5K",
+   "platform": "iOS",
+   "feature": "Apple Watch 九週由零完成 5 公里的跑步訓練計劃",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/28/journey-to-5k-watch-edition-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "JPO Gym Tracker",
+   "platform": "iOS",
+   "feature": "點選肌肉群以日曆回顧每週訓練部位",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/28/jpo-gym-tracker-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Just Sticky Notes",
+   "platform": "iOS",
+   "feature": "五個固定槽位記事小工具，主畫面或鎖定畫面點按直達編輯",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/28/just-sticky-notes-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Memosette",
+   "platform": "iOS",
+   "feature": "復古應答機錄音，裝置端轉文字並以紙條形式呈現",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/28/memosette-voice-recorder-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Panic Tidy",
+   "platform": "iOS",
+   "feature": "5 分鐘衝刺、轉盤與快速小任務的遊戲化家居整理",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/28/panic-tidy-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "PocketShot",
+   "platform": "iOS",
+   "feature": "長截圖拼接、錄屏滾動截圖、裝置外框與自動遮蔽敏感資訊",
+   "free_info": "Pro 終生版現為 $0 限時免費，未載截止期限（未經原文確認，原站 DNS 無法解析，依 Feedly 摘要並以 App Store 交叉查證 Pro Lifetime $0.00）",
+   "url": "https://www.aiphone.com.tw/pocketshot.html"
+  },
+  {
+   "name": "Real Photo Cleaner",
+   "platform": "iOS",
+   "feature": "找出重複與相似相片、截圖及大型影片，逐組覆核後清理釋放空間",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/28/real-photo-cleaner-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Recipe Book",
+   "platform": "iOS",
+   "feature": "集中保存紙卡、截圖與訊息中的食譜並快速查找",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/28/recipe-book-my-recipe-keeper-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "RunBite",
+   "platform": "iOS",
+   "feature": "iPhone GPS 記錄跑步路線、距離、配速與步數統計",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/28/runbite-gps-run-step-coach-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-3/"
+  },
+  {
+   "name": "Sound Room",
+   "platform": "iOS",
+   "feature": "離線音景工作室，五種專注放鬆模式與即時混音",
+   "free_info": "原價 US $0.99，限時免費下載，未載截止期限（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/28/sound-room-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Vekunel",
+   "platform": "iOS",
+   "feature": "比較加購達免運門檻前後的實際付款差額",
+   "free_info": "原價 US $0.99，現可免費下載，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/vekunel-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Zi Yue English",
+   "platform": "iOS",
+   "feature": "測量詞彙量後按程度直讀英文小說，附中文注釋",
+   "free_info": "原價 US $0.99，限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/27/zi-yue-english-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "AT32 VSCode IDE",
+   "platform": "PC",
+   "feature": "AT32 MCU 嵌入式開發，專案建立、編譯、韌體燒錄與線上除錯",
+   "free_info": "官方擴充套件可免費使用，未載截止期限（原文已確認）",
+   "url": "https://www.inside.com.tw/article/43268-AT32%20VSCode%20IDE"
+  },
+  {
+   "name": "BentoPDF",
+   "platform": "PC",
+   "feature": "免上傳的開源 PDF 工具箱，合併、分割、壓縮、OCR 等 100 多種工具在瀏覽器本機完成",
+   "free_info": "免上傳、免註冊、免費使用，無廣告與次數限制，商用需另購商業授權（原文已確認）",
+   "url": "https://free.com.tw/bentopdf/"
+  },
+  {
+   "name": "Firefox Color",
+   "platform": "PC",
+   "feature": "設計 Firefox 佈景主題，自訂工具列、分頁、背景與搜尋欄配色",
+   "free_info": "Firefox 官方免費擴充套件，未載截止期限（原文已確認）",
+   "url": "https://www.inote.tw/firefox-color"
+  },
+  {
+   "name": "Hy4.1 flash",
+   "platform": "PC",
+   "feature": "騰訊混元模型，處理簡報、文件、試算表與操作電腦（WorkBuddy 內使用）",
+   "free_info": "在 WorkBuddy 內限時免費至 2027-01-31，API 呼叫仍照價付費（原文已確認）",
+   "url": "https://www.soft4fun.net/tech/news/tencent-hy4-1-flash-open-weights.htm"
+  },
+  {
+   "name": "LibreOffice Writer",
+   "platform": "PC",
+   "feature": "免費開源文字處理，製作企劃書、表格、目次並匯出 PDF",
+   "free_info": "免費、開源軟體，可下載或用免安裝 Portable 版（原文已確認）",
+   "url": "https://www.inote.tw/libreoffice-writer-tutorial"
+  },
+  {
+   "name": "Simply Good Pictures 7",
+   "platform": "PC",
+   "feature": "一鍵自動調整照片曝光、對比與色偏的修圖工具（Windows／macOS／Linux）",
+   "free_info": "一年完整授權限時免費，放送至 2026-12-29 15:59 截止（未經原文確認，原站 DNS 無法解析，依 Feedly 標題／摘要，平台經官方產品頁交叉查證）",
+   "url": "https://www.drsoft.com.tw/simply-good-pictures-7-free-license/"
+  },
+  {
+   "name": "紀念碑谷 3",
+   "platform": "PC",
+   "feature": "轉換視角、扭轉重力解開不可能建築謎題，可駕船探索（Windows，Epic Games）",
+   "free_info": "Epic Games 限時免費領取，截止 2026-12-29 00:00（香港／台灣時間），領取後永久保留（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+   "url": "https://www.newmobilelife.com/2026/12/28/monument-valley-3-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  }
+ ],
+ "notes": "晨間紀念碑谷 3 去重：Epic Games 限時免費《紀念碑谷 3》只送一天，轉換視角解開立體謎題的解謎遊戲（免費資源網，給定 URL https://free.com.tw/epic-games-monument-valley-3/ 自動跳轉至 https://free.com.tw/epic-games-monument-valley-3-free/ ，Published 2026-12-28 00:14:35、Received 01:19:40，原文已確認領取截止 2026-12-29 00:00 台灣時間、領取後永久保留、原價參考 Steam NT$259）與【限時免費】眼睛看到的不一定是真的！視覺解謎遊戲《紀念碑谷 3》，放送到 12/29 凌晨 0:00（Dr.愛瘋 APP Navi，https://www.drsoft.com.tw/epic-games-2026-monument-valley-3/ ，Published 2026-12-28 00:29:49、Received 01:13:19，原站 DNS 無法解析、未經原文確認，截止時間與前兩篇一致）與流動日報同遊戲同活動，依軟體名去重只列一項、保留流動日報列。\n晨間連結驗證：33 篇開啟原文查證，31 篇確認為該篇文章（Fola、Journey to 5K、Memosette、紀念碑谷 3 流動日報版改列站內同題實際 URL 並確認可開啟）；Claude Code／Cowork 故障篇與 Simply Good Pictures 7 未經原文確認，原因與依據已註明於各列。\n午間連結驗證：23 篇開啟原文查證，17 篇確認為該篇文章（Kagi Mail、AI 法庭、Gmail、Sound Room、Habitizer 改列站內同題實際 URL 並確認可開啟）；Nike、iPhone Duo 2、科技早餐、iPhone 20 Pro 與 PocketShot 未經原文確認，原因與依據已註明於各列。\n晚間免費未列：雙鏡頭同框拍攝融合場景　原價 US $0.99《HDRDuo》限時免費（流動日報，Feedly 給定 URL https://newtab.appledaily.com/%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-hdrduo-%e9%9b%99%e9%8f%a1%e9%a0%ad%e5%90%8c%e6%a1%86%e6%8b%8d%e6%94%9d%e8%9e%8d%e5%90%88%e5%a0%b4%e6%99%af/ 網域無法解析，Published 2026-12-28 19:06:42、Received 19:11:28）交叉查證價格不一致（App Store 曾標 US $9.99、開發者頁稱免費下載加 Pro 訂閱），免費資訊無法確認，未經原文確認，依規則不列免費表。\n晚間連結驗證：42 篇開啟原文查證，35 篇確認為該篇文章（Mistral、LIGHTWELL、手機記憶體、HushConvert、Gemini 加密設防、黃仁勳改列站內同題實際 URL 並確認）；Google 商家 LINE 與 Antigravity Apps（免費資源網）原站無法開啟，依摘要整理並註明未經原文確認；HDRDuo 未列，原因如上。"
+}
