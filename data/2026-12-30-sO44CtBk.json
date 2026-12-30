@@ -1,0 +1,944 @@
+{
+ "date": "2026-12-30",
+ "conclusion": "今日焦點為 Gemini 4 程式碼遭竊與 AI 安全訴訟升溫，MyData 外洩與 LINE ZIP 木馬警示亦需留意，免費表新增多款限時免費 App 與開源工具。",
+ "stats": "全天收集 119 篇，科技 70 則、免費APP／軟體 41 項",
+ "highlights": [
+  {
+   "title": "Google 證實 Gemini 4 Hydrogen、Carbon 模型程式碼遭竊，測試環境遭入侵",
+   "summary": "Google 12 月 29 日公布，託管 Gemini 模型的獨立雲端測試環境 12 月 24–25 日遭入侵，攻擊者利用員工憑證漏洞取得 Gemini 4 Hydrogen 與 Carbon 程式碼副本，存取已阻斷並與執法部門合作；稱無跡象顯示模型遭竄改或客戶、用戶、訓練資料受影響（原文已確認）",
+   "url": "https://www.inote.tw/gemini-model-code-theft-security-incident",
+   "topic": "AI／資安"
+  },
+  {
+   "title": "Anthropic OSS Scanner 公布成果：594 個開源專案修復 21,337 項問題",
+   "summary": "Anthropic 12 月 22 日公布，Scanner 共提出 85,077 項報告，維護者已修復 21,337 項（25%），高／危急嚴重度修復 4,378 項，修補時間中位數 6.6 天；免費服務限符合資格的開源專案核心維護者申請（原文已確認）",
+   "url": "https://www.inote.tw/anthropic-oss-scanner-claude-security-research",
+   "topic": "AI／資安"
+  },
+  {
+   "title": "MAGI-2 開放權重：482B AI 影片生成模型，推論需八張 GPU",
+   "summary": "Sand AI 12 月 28 日釋出基礎模型權重與推論程式，總參數 482B、每 token 啟用約 27B，影音同步生成，公開版輸出 540p／720p；主模型權重約 965 GB，官方推論需八張約 240 GB 顯示記憶體 GPU；授權僅限非商業用途（原文已確認）",
+   "url": "https://www.inote.tw/magi-2-open-weight-video-generation",
+   "topic": "AI"
+  },
+  {
+   "title": "美國四州起訴 OpenAI、Anthropic 等 9 家 AI 大廠，要求獨立安全審查",
+   "summary": "羅德島、肯塔基、新墨西哥、新罕布夏四州 12 月 16 日聯合起訴九個企業集團（共 16 個法律實體），要求高風險模型獨立安全審查及五項監督措施；12 月 28 日七名研究人員宣誓聲明，OpenAI 與 Anthropic 已反駁，目前無法院命令既有服務停用（原文已確認；Feedly 給定 URL 導向首頁，改列站內同題實際 URL）",
+   "url": "https://www.inote.tw/us-four-state-ai-safety-lawsuit",
+   "topic": "AI"
+  },
+  {
+   "title": "Mistral Vibe 雲端沙箱遭入侵，原始碼與憑證可能受影響",
+   "summary": "Mistral AI 12 月 27 日確認 Vibe Code 與 Vibe Work 部分雲端沙箱遭未授權存取，受影響為 11 月 3、4 日建立且仍啟用的部分沙箱，客戶自 12 月 24 日起收到通知；可能涉及 GitHub 原始碼、上傳檔案與密碼／API Key，入侵途徑與受影響人數未公布（原文已確認）",
+   "url": "https://www.inote.tw/mistral-vibe-sandbox-security-incident",
+   "topic": "AI／資安"
+  }
+ ],
+ "groups": [
+  {
+   "topic": "AI／資安",
+   "items": [
+    {
+     "title": "Google 測試環境遭入侵　Gemini 4 Carbon 與 Hydrogen 程式碼被盜取",
+     "summary": "Google 12 月 29 日公布測試環境 12 月 24–25 日遭入侵，Gemini 4 Hydrogen 與 Carbon 程式碼副本被取得，存取已阻斷；無跡象顯示模型遭竄改或用戶資料受影響（原文已確認；與海芋小站同事件）",
+     "url": "https://www.newmobilelife.com/2026/12/30/google-gemini-code-intrusion/",
+     "topic": "AI／資安"
+    },
+    {
+     "title": "Gemini 密碼學安全限制：Google 防止 AI 破解加密，Carbon、Neon 分批部署",
+     "summary": "Google DeepMind 12 月 27 日宣布為 Carbon 與 Neon 分批部署密碼學安全措施，限制以 AI 破解廣泛使用的加密，預期僅少量特定請求受影響；防禦性資安、教學與後量子密碼遷移仍支援，密碼學專屬政策生效日未公布（原文已確認；Feedly 給定 URL 導向首頁，改列站內同題實際 URL）",
+     "url": "https://www.inote.tw/gemini-cryptanalysis-safeguards",
+     "topic": "AI／資安"
+    },
+    {
+     "title": "Google 聖誕節遭駭、Gemini 4 程式碼遭竊",
+     "summary": "Google 12 月 29 日證實測試環境於聖誕節期間遭駭，攻擊者取得 Gemini 4 Hydrogen 與 Carbon 兩款模型程式碼，下一代模型未見受影響（未經原文確認，Cloudflare 人機驗證，依 Feedly 摘要整理）",
+     "url": "https://www.inside.com.tw/article/43287-gemini-3-pro-2026",
+     "topic": "AI／資安"
+    },
+    {
+     "title": "駭客聖誕節闖入 Google 測試環境複製 Gemini 4 程式碼",
+     "summary": "攻擊者利用員工憑證相關漏洞取得 Gemini 4 Hydrogen 與 Carbon 程式碼副本，Google 表示未發現客戶與訓練資料遭存取（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/google-gemini-4-code-stolen-testing-environment.htm",
+     "topic": "AI／資安"
+    },
+    {
+     "title": "Google 證實測試環境遭駭，兩款 Gemini 4 模型程式碼遭竊",
+     "summary": "Gemini 測試環境遭入侵，模型權重是否外流未明（未經原文確認，Cloudflare 阻擋，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/google-gemini-4-code-stolen-in-hack/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI／資安"
+    }
+   ]
+  },
+  {
+   "topic": "AI／平台",
+   "items": [
+    {
+     "title": "ChatGPT、Codex 將終止 Intel Mac 官方支援，2027 年 1 月 15 日起",
+     "summary": "OpenAI 12 月 18 日公告，2027-01-15 起結束 Intel Mac 上 ChatGPT 桌面版、Codex CLI 與 IDE 擴充功能官方支援；既有安裝不遠端停用，網頁版不受影響（原文已確認）",
+     "url": "https://www.inote.tw/chatgpt-codex-intel-mac-support-end",
+     "topic": "AI／平台"
+    },
+    {
+     "title": "ChatGPT 桌面版 1 月 15 日停止支援 Intel Mac",
+     "summary": "ChatGPT 與 Codex 桌面版 2027-01-15 停支 Intel Mac，可改用網頁版（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://pcrookie.com/chatgpt-codex-intel-mac-support/",
+     "topic": "AI／平台"
+    }
+   ]
+  },
+  {
+   "topic": "半導體／產業",
+   "items": [
+    {
+     "title": "SK Hynix 外判維修員偷 RAM　總值 12.8 萬美元被判囚 18 個月",
+     "summary": "外判員工偷竊記憶體產品總值約 12.8 萬美元，判囚 18 個月；零件價格上漲帶動二手市場（未經原文確認，Feedly 給定 URL 410，依 Feedly 標題／摘要整理）",
+     "url": "https://www.newmobilelife.com/2026/12/30/sk-hynix-ram-theft/",
+     "topic": "半導體／產業"
+    }
+   ]
+  },
+  {
+   "topic": "手機硬體",
+   "items": [
+    {
+     "title": "Galaxy S27 系列傳聞二月下旬發佈　四款機型包括新增 Pro",
+     "summary": "消息指 Galaxy S27 系列或於 2027 年 2 月下旬 Galaxy Unpacked 發佈，陣容傳聞四款機型，新增 Galaxy S27 Pro（未經原文確認，Feedly 給定 URL 410，依 Feedly 標題／摘要整理）",
+     "url": "https://www.newmobilelife.com/2026/12/30/galaxy-s27-series-rumor/",
+     "topic": "手機硬體"
+    },
+    {
+     "title": "Galaxy S27 Ultra　傳聞取消 3 倍獨立鏡頭 主鏡裁切相質惹質疑",
+     "summary": "12 月 29 日報道指 S27 Ultra 或取消獨立 3 倍長焦鏡頭，改以主鏡裁切提供 3 倍焦段，爆料者 Ice Universe 指裁切相質遜於原生鏡頭（未經原文確認，Feedly 給定 URL 410，依 Feedly 標題／摘要整理）",
+     "url": "https://www.newmobilelife.com/2026/12/29/galaxy-s27-ultra-3x-zoom/",
+     "topic": "手機硬體"
+    },
+    {
+     "title": "Xiaomi 18 Max 傳雙 2 億像素鏡頭　或名 18T Pro Max 出海外",
+     "summary": "12 月 28 日消息指測試機配雙 2 億像素鏡頭，主鏡 1/1.28 吋、潛望長焦 1/1.56 吋，傳搭載 Snapdragon 8 Elite Gen 6、電池約 8,000mAh；海外或名 Xiaomi 18T Pro Max，未獲官方確認（原文已確認；Feedly 給定 URL 410，改列站內同題實際 URL）",
+     "url": "https://www.newmobilelife.com/2026/12/29/xiaomi-18-max-200mp/",
+     "topic": "手機硬體"
+    },
+    {
+     "title": "iPhone 18 傳聞 3 月發佈　推算源於 3 月 10 日交付說法",
+     "summary": "據報 Apple 計劃 2027 年春季推出非 Pro 的 iPhone 18、iPhone 18e 及 iPhone Air 2，爆料者稱 3 月 10 日交付、推算可能 3 月 3 日發佈，消息未經確認（原文已確認；Feedly 給定 URL 無法開啟，改列站內同題實際 URL）",
+     "url": "https://www.newmobilelife.com/2026/12/29/iphone-18-rumored-march-launch/",
+     "topic": "手機硬體"
+    },
+    {
+     "title": "Apple 第二代屏下鏡頭目標 2028–2029 年",
+     "summary": "消息指 Apple 目標於 2028 或 2029 年推出 iPhone 第二代屏下鏡頭，新元件針對入光量與屏幕亮度開發，規格未獲官方確認（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/30/apple-under-display-camera-2028/",
+     "topic": "手機硬體"
+    }
+   ]
+  },
+  {
+   "topic": "軍事科技／產業",
+   "items": [
+    {
+     "title": "美國海軍陸戰隊採用 Overland AI 自駕車 IBEX 強化防空野戰補給",
+     "summary": "IBEX 自主地面車輛 10 月 7 日公開，已納入海軍陸戰隊 MADIS 防空整合系統作自主補給；酬載 2,000 磅、自駕時速逾 35 英里、巡航約 250 英里，合約由約 2,000 萬美元擴大至約 2,500 萬美元（原文已確認；Feedly 給定 URL 無法開啟，改列站內同題實際 URL）",
+     "url": "https://www.soft4fun.net/tech/news/overland-ai-ibex-usmc-madis.htm",
+     "topic": "軍事科技／產業"
+    }
+   ]
+  },
+  {
+   "topic": "AI／軟體開發",
+   "items": [
+    {
+     "title": "AI 寫程式比人快，工程師價值轉向判斷",
+     "summary": "AI 程式設計工具普及後原型易做，但能運作不等於能長久使用；工程人員價值轉向判斷該做什麼、哪裡能走捷徑、哪裡不能（未經原文確認，Cloudflare 阻擋，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/developer-survey-ai-coding/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI／軟體開發"
+    }
+   ]
+  },
+  {
+   "topic": "AI 模型",
+   "items": [
+    {
+     "title": "Claude Fable 5.2 與 Mythos 5.2 差異",
+     "summary": "Anthropic 11 月 9 日發布兩款高階模型，整理安全措施、使用資格、官方跑分與 API 費用；Fable 供一般付費方案，Mythos 限受邀機構（原文已確認）",
+     "url": "https://www.inote.tw/claude-fable-5-2-mythos-5-2-comparison",
+     "topic": "AI 模型"
+    },
+    {
+     "title": "GPT-6.3 Astra 旗艦模型",
+     "summary": "2026 年 12 月 11 日推出，支援原生影音理解與持續推理，整理官方跑分、ChatGPT 方案與 API 價格，未見免費方案資訊（原文已確認；Feedly 給定連結 DNS 失效，改列站內實際 URL）",
+     "url": "https://www.inote.tw/gpt-6-3-astra",
+     "topic": "AI 模型"
+    },
+    {
+     "title": "Claude Opus 5.6 與 Sonnet 5.6",
+     "summary": "Anthropic 12 月 21 日發布，整理官方基準、API 價格與方案差異；Sonnet 5.6 為免費版預設模型，另列免費表（原文已確認；Feedly 給定連結 DNS 失效，改列站內實際 URL）",
+     "url": "https://www.inote.tw/claude-opus-5-6-sonnet-5-6-comparison",
+     "topic": "AI 模型"
+    },
+    {
+     "title": "Kimi K3.2 Flash 發表",
+     "summary": "首款 Flash 模型，支援 1M Token 上下文、圖片與影片，整理 9 項官方評測與 API 價格，未見明確免費方案（原文已確認）",
+     "url": "https://www.inote.tw/kimi-k3-2-flash",
+     "topic": "AI 模型"
+    }
+   ]
+  },
+  {
+   "topic": "AI 生圖",
+   "items": [
+    {
+     "title": "ChatGPT Images 2.6 生圖更新",
+     "summary": "OpenAI 2026 年 11 月 4 日發布，含 Sunburst／Flare 差異、局部修圖、GIF、SVG 與 API 價格；全部方案包括免費方案可使用，另列免費表（原文已確認）",
+     "url": "https://www.inote.tw/chatgpt-images-2-6",
+     "topic": "AI 生圖"
+    }
+   ]
+  },
+  {
+   "topic": "平台政策／Android",
+   "items": [
+    {
+     "title": "Google Play 權限新制 2027 年 1 月 27 日更新",
+     "summary": "2027-01-27 更新四項權限政策，涉及地理圍欄、聯絡人、精確定位與電話驗證遷移，比較 Geofence API、Contact Picker、Location Button 等替代方案（原文已確認）",
+     "url": "https://www.inote.tw/google-play-permissions-policy-2027",
+     "topic": "平台政策／Android"
+    }
+   ]
+  },
+  {
+   "topic": "平台政策／iOS",
+   "items": [
+    {
+     "title": "App Store 年齡分級申報須於 2027 年 1 月 12 日前完成",
+     "summary": "Apple 要求所有 App 於 2027-01-12 前完成新增申報，涵蓋 Shared Location、Dating and Relationships 等項目（原文已確認）",
+     "url": "https://www.inote.tw/app-store-age-rating-declaration-2027",
+     "topic": "平台政策／iOS"
+    }
+   ]
+  },
+  {
+   "topic": "AI 影片",
+   "items": [
+    {
+     "title": "MAGI-2.5 AI 影片模型登上 Higgsfield",
+     "summary": "最多可使用 70 個參考素材，支援影片修改與前後延伸，整理與 MAGI-2 差異、Credits 與創作情境；原文提及 Free 方案，另列免費表（原文已確認）",
+     "url": "https://www.inote.tw/magi-2-5-higgsfield-ai-video",
+     "topic": "AI 影片"
+    }
+   ]
+  },
+  {
+   "topic": "AI 政策",
+   "items": [
+    {
+     "title": "Gemini 禁用政策 1 月 5 日更新",
+     "summary": "Gemini 使用規定 1 月 5 日更新，寫程式、學資安是否被擋受關注；安全審查與課本密碼學仍可詢問（原文已確認）",
+     "url": "https://www.pcrookie.com/gemini-cryptanalysis-policy-guide/",
+     "topic": "AI 政策"
+    }
+   ]
+  },
+  {
+   "topic": "資安／詐騙",
+   "items": [
+    {
+     "title": "LINE 稅務審查 ZIP 檔詐騙警示",
+     "summary": "提醒小心假冒稅務審查的 ZIP 檔詐騙，整理帳號中毒症狀與 8 招緊急自救方法（未經原文確認，Feedly 連結 404 且站內無同題實際 URL，依 Feedly 標題／摘要整理）",
+     "url": "https://mrmad.com.tw/line-tax-audit-zip-scam",
+     "topic": "資安／詐騙"
+    },
+    {
+     "title": "LINE 稅務審查壓縮檔木馬，資安署示警勿點開",
+     "summary": "偽裝稅務審查的壓縮檔木馬，整理收到與誤開處理步驟（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://free.com.tw/line-tax-zip-trojan/",
+     "topic": "資安／詐騙"
+    },
+    {
+     "title": "LINE ZIP 木馬警訊，資安署公布可疑檔名與防護措施",
+     "summary": "資安署公布 2 種可疑檔名、3 項防護措施與誤開處理（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.inote.tw/line-zip-malware-security-warning",
+     "topic": "資安／詐騙"
+    }
+   ]
+  },
+  {
+   "topic": "雲端／產業動態",
+   "items": [
+    {
+     "title": "Google Cloud 資料上雲 4 大挑戰",
+     "summary": "舊系統算力不足以支撐行銷名單同步、客群分眾與歷史交易分析，CloudMile 萬里雲工程師分享資料上雲實戰心得（未經原文確認，Cloudflare 阻擋，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/cloudmile-google-cloud-migration/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "雲端／產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "硬體／遊戲",
+   "items": [
+    {
+     "title": "Anyway 把 Game Boy 變隨身聽",
+     "summary": "nanu 推出的特製 Game Boy 卡匣可播放 microSD 卡音樂與圖片，音樂還能轉換為節奏遊戲（未經原文確認，Feedly 連結失效且站內無同題實際 URL，依 Feedly 標題／摘要整理）",
+     "url": "https://www.techbang.com/posts/128662-anyway-game-boy-music-cartridge",
+     "topic": "硬體／遊戲"
+    }
+   ]
+  },
+  {
+   "topic": "資安／產業動態",
+   "items": [
+    {
+     "title": "宏塑工業（3463）資安事件",
+     "summary": "12 月 28 日公告部分伺服器檔案遭惡意加密，非核心內部系統受影響，生產及出貨未受影響，文中整理時間軸與防護建議（原文已確認；Feedly 給定連結 DNS 失效，改列站內實際 URL）",
+     "url": "https://www.inote.tw/foreshot-industrial-cyberattack-2026",
+     "topic": "資安／產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "AI 法規／隱私",
+   "items": [
+    {
+     "title": "韓國發布代理型 AI 個資指南",
+     "summary": "韓國個資委 12 月 28 日發布《代理型 AI 個資處理指南》；用戶按了批准，業者仍有保護義務，不能轉嫁責任（未經原文確認，Cloudflare 阻擋，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/south-korea-pipc-agentic-ai-privacy-guide/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI 法規／隱私"
+    }
+   ]
+  },
+  {
+   "topic": "AI 法規",
+   "items": [
+    {
+     "title": "中國首部全面性 AI 法草案送審",
+     "summary": "12 月 28 日送交全國人大常委會初審，草案共 6 章 81 條，「關鍵 AI」設特別規定，開源模型責任歸屬待釐清（未經原文確認，Cloudflare 阻擋，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/china-takes-first-step-on-ai-law/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI 法規"
+    },
+    {
+     "title": "中國人工智慧法草案送進人大審議，關鍵 AI 將有特別規定",
+     "summary": "草案共 6 章 81 條，分級分類治理，「關鍵人工智能」設特別規定（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/china-ai-law-draft.htm",
+     "topic": "AI 法規"
+    }
+   ]
+  },
+  {
+   "topic": "AI／版權",
+   "items": [
+    {
+     "title": "Sony Music 下架 AI《鬼滅之刃》電影",
+     "summary": "Ezjie 稱獨自花約 5 日以 Kling 生成 103 分鐘電影，影片上載數日後遭 Sony Music 版權投訴下架，創作者公開回應（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/30/sony-demon-slayer-ai-takedown/",
+     "topic": "AI／版權"
+    }
+   ]
+  },
+  {
+   "topic": "平台／App 動態",
+   "items": [
+    {
+     "title": "流動日報新增「限免兌換」專區",
+     "summary": "多位 Apps 開發者願送出終生版兌換碼給讀者，站方新增專區集中追蹤兌換碼（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/30/new-redeem-code-tab/",
+     "topic": "平台／App 動態"
+    }
+   ]
+  },
+  {
+   "topic": "半導體／產業動態",
+   "items": [
+    {
+     "title": "【科技早餐】台達電泰國擴產約 132 億元",
+     "summary": "泰國 BOI 12 月 28 日核准台達電擴產約 132 億元，泰國成研發與營運重鎮；台灣矽光子產業拚 2031 年全球市占五成，全文精選 8 則新聞（未經原文確認，Cloudflare 阻擋，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/delta-thailand-ai-expansion/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "半導體／產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "App 功能更新",
+   "items": [
+    {
+     "title": "WhatsApp 測試新媒體中心",
+     "summary": "集中顯示各聊天室近期照片、影片與連結，免逐個聊天室查找；目前僅向部分 TestFlight 測試 iPhone 用戶開放（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/30/whatsapp-tests-media-hub/",
+     "topic": "App 功能更新"
+    }
+   ]
+  },
+  {
+   "topic": "系統更新／穿戴",
+   "items": [
+    {
+     "title": "watchOS 27 三項錶面更新",
+     "summary": "新增 Siri Modular 錶面與多項健康相關複雜功能，Modular 錶面擴充顏色選擇（原文已確認）",
+     "url": "https://www.newmobilelife.com/2026/12/30/watchos-27-three-watch-face-updates/",
+     "topic": "系統更新／穿戴"
+    }
+   ]
+  },
+  {
+   "topic": "資安／個資",
+   "items": [
+    {
+     "title": "MyData 資安事件 45.9 萬戶疑外流",
+     "summary": "458,986 戶資料可能遭存取，12 月 30 日上午 10 點開放查詢，文中整理官方公告、時間軸與 5 個防護建議（原文已確認）",
+     "url": "https://www.inote.tw/mydata-data-breach-taiwan-2026",
+     "topic": "資安／個資"
+    },
+    {
+     "title": "MyData 戶籍資料外洩查詢開放",
+     "summary": "以身分證號、姓名、生日查詢是否受 MyData 平台資安事件影響（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://free.com.tw/mydata-breach-check/",
+     "topic": "資安／個資"
+    },
+    {
+     "title": "MyData 個資外洩怎麼查，近 46 萬戶籍資料遭竊",
+     "summary": "近 46 萬戶籍資料外洩影響與 3 招防詐（未經原文確認，依 Feedly 標題整理）",
+     "url": "https://mrmad.com.tw/mydata-data-breach-check",
+     "topic": "資安／個資"
+    }
+   ]
+  },
+  {
+   "topic": "AI 影像模型",
+   "items": [
+    {
+     "title": "阿里推出 Qwen-Image-3.5，主打改上百輪也不容易走樣",
+     "summary": "支援最多 10 張參考圖、透明背景與數十種語言文字算圖，API 每張 1K US $0.04（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/qwen-image-3-5-multi-round-image-editing.htm",
+     "topic": "AI 影像模型"
+    }
+   ]
+  },
+  {
+   "topic": "AI／產業動態",
+   "items": [
+    {
+     "title": "Meta AI 長私下稱「人類很笨」的錄音外流，Alexandr Wang 發文道歉",
+     "summary": "閉門聚會錄音曝光其未來設想，整理錄音重點與道歉聲明（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.soft4fun.net/tech/news/meta-alexandr-wang-leaked-audio-apology.htm",
+     "topic": "AI／產業動態"
+    },
+    {
+     "title": "Meta 首席 AI 官錄音惹爭議，稱人類愚蠢及 AI 將取代工人",
+     "summary": "紐約時報取得閉門錄音，Alexandr Wang 談 AI 未來；與硬是要學同事件（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.newmobilelife.com/2026/12/30/meta-wang-leaked-recording-comments/",
+     "topic": "AI／產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "軍事科技／無人機",
+   "items": [
+    {
+     "title": "Northrop Grumman YFQ-48A「Talon Blue」完成首次全自主飛行",
+     "summary": "自費研發的無人戰機完成首次全自主飛行（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.soft4fun.net/tech/news/yfq-48a-talon-blue-first-flight.htm",
+     "topic": "軍事科技／無人機"
+    }
+   ]
+  },
+  {
+   "topic": "AI 產品策略",
+   "items": [
+    {
+     "title": "Google Labs 如何尋找下一個 AI 熱門產品",
+     "summary": "新點子從 1 至 2 名工程師起步、行不通就停，Alphabet 資本支出大增下以小團隊快速試錯尋找 AI 產品（未經原文確認，Cloudflare 阻擋，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/how-google-labs-finds-next-ai-hit/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI 產品策略"
+    }
+   ]
+  },
+  {
+   "topic": "平台功能更新",
+   "items": [
+    {
+     "title": "LINE 無痕預覽開放試用，不顯示已讀先看訊息",
+     "summary": "LINE Labs 長按預覽不顯示已讀；僅免費試用至 2027-03-31，之後可能需訂閱，不列免費表（原文已確認）",
+     "url": "https://pcrookie.com/line-labs-message-preview/",
+     "topic": "平台功能更新"
+    }
+   ]
+  },
+  {
+   "topic": "軍事科技／機器人",
+   "items": [
+    {
+     "title": "以色列成立第四軍種專管機器人，目標 2028 年底前採購 100 萬架無人機",
+     "summary": "IDF 成立機器人與自主系統部隊（未經原文確認，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/israel-idf-robotics-force-million-drones/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "軍事科技／機器人"
+    }
+   ]
+  },
+  {
+   "topic": "產業動態／專欄",
+   "items": [
+    {
+     "title": "2026 年回顧：盤點創業投資過的事",
+     "summary": "CloudMile 創辦人劉永信年度回顧與事業盤點（未經原文確認，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/spencerliu-2026-year-review/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "產業動態／專欄"
+    }
+   ]
+  },
+  {
+   "topic": "AI／半導體",
+   "items": [
+    {
+     "title": "AMD AI Developer Day 集結產官學與開源社群",
+     "summary": "拆解企業 AI 落地與降本增效全端解方（未經原文確認，Cloudflare 阻擋，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/amd-ai-developer-day-adi-taione-opensource4you/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI／半導體"
+    }
+   ]
+  },
+  {
+   "topic": "電動車／產業動態",
+   "items": [
+    {
+     "title": "Tesla 車門把手調查擴大至 370 萬輛，NHTSA 升級為工程分析",
+     "summary": "NHTSA 擴大調查電子車門把手至 370 萬輛（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.inside.com.tw/article/43293-nhtsa-tesla-door-handle-probe-3-7-million-cars",
+     "topic": "電動車／產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "平台更新",
+   "items": [
+    {
+     "title": "Google Earth Pro 桌面版 2027 年 6 月 25 日停止下載",
+     "summary": "歷史影像移至網頁版，免費網頁版另列免費表（原文已確認）",
+     "url": "https://pcrookie.com/google-earth-pro-desktop-download-end/",
+     "topic": "平台更新"
+    }
+   ]
+  },
+  {
+   "topic": "系統更新／資安",
+   "items": [
+    {
+     "title": "iOS 27.3.1 安全性更新，修補 AirDrop 自動收檔手法",
+     "summary": "整理 AirDrop 研究示範、機型對照與接收設定（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://pcrookie.com/iphone-ios-27-3-1-airdrop-security-update/",
+     "topic": "系統更新／資安"
+    }
+   ]
+  },
+  {
+   "topic": "能源／產業動態",
+   "items": [
+    {
+     "title": "希臘 PPC 將全資收購 Metlen 約 1,000 MW 電池儲能計畫",
+     "summary": "PPC 改全資持有約 1,000 MW 儲能計畫（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.inside.com.tw/article/43292-public-power-corporation-metlen-battery-storage",
+     "topic": "能源／產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "半導體／HBM",
+   "items": [
+    {
+     "title": "Micron 宣布在紐約州投資 250 億美元，興建美國第一座 HBM 先進封裝廠",
+     "summary": "Marcy 封裝廠預計 2031 年 HBM 生產（原文已確認）",
+     "url": "https://www.soft4fun.net/tech/news/micron-25-billion-marcy-hbm-advanced-packaging.htm",
+     "topic": "半導體／HBM"
+    }
+   ]
+  },
+  {
+   "topic": "軍事科技",
+   "items": [
+    {
+     "title": "洛馬首度用海馬斯發射衝壓動力 PrSM 增程型",
+     "summary": "HIMARS 發射 PrSM Increment 4，驗證助推器接力衝壓發動機（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.soft4fun.net/tech/news/lockheed-prsm-increment-4-himars-flight.htm",
+     "topic": "軍事科技"
+    },
+    {
+     "title": "日本著手建立垂直發射潛艦生產基礎，潛射極超音速飛彈同步開發",
+     "summary": "2027 年度防衛預算納入 VLS 潛艦與潛射極超音速飛彈（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.soft4fun.net/tech/news/japan-fy2027-vls-submarine-hypersonic.htm",
+     "topic": "軍事科技"
+    }
+   ]
+  },
+  {
+   "topic": "AI 晶片／半導體",
+   "items": [
+    {
+     "title": "摩爾線程發表旗艦 AI 晶片 MTT S6000",
+     "summary": "推出訓練晶片 S6000、推論晶片 T1000 與 256 卡超級節點，主打以中國自製硬體訓練十兆參數模型（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.soft4fun.net/tech/news/moore-threads-mtt-s6000-mdc-2026.htm",
+     "topic": "AI 晶片／半導體"
+    }
+   ]
+  },
+  {
+   "topic": "AI／隱私",
+   "items": [
+    {
+     "title": "Anthropic 公布 Claude 裝置檢查蒐集了什麼",
+     "summary": "公開裝置檢查蒐集項目，含硬體序號、TPM 公鑰、VPN 狀態，手機 App 亦有類似程式碼（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.soft4fun.net/tech/news/anthropic-claude-device-check-data-mobile-apps.htm",
+     "topic": "AI／隱私"
+    },
+    {
+     "title": "Claude Desktop 被挖出裝置檢查模組，Anthropic 稱反帳號農場測試已關閉",
+     "summary": "逆向工程發現加密裝置檢查模組，Anthropic 稱為反帳號農場測試且已關閉；與硬是要學同事件（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.inside.com.tw/article/43284-claude-desktop-umber-finch-device-check-module-reverse-engineering-anthropic-test-turned-off",
+     "topic": "AI／隱私"
+    }
+   ]
+  },
+  {
+   "topic": "AI 安全／產業動態",
+   "items": [
+    {
+     "title": "AI 公司前員工宣誓聲明，指控 OpenAI、Anthropic 為趕產品放寬安全標準",
+     "summary": "四州訴訟附 7 份前員工宣誓聲明，指控放寬安全標準（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.soft4fun.net/tech/news/ai-researchers-sworn-declarations-openai-anthropic.htm",
+     "topic": "AI 安全／產業動態"
+    }
+   ]
+  },
+  {
+   "topic": "AI 產業／GPU",
+   "items": [
+    {
+     "title": "GPU 租金恐再翻倍、AI 用起來卻更便宜",
+     "summary": "投資人看 2027 年，前沿實驗室定價權將面臨考驗（未經原文確認，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/ai-cheaper-to-use-pricier-to-build-2027/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI 產業／GPU"
+    }
+   ]
+  },
+  {
+   "topic": "AI 產業／專欄",
+   "items": [
+    {
+     "title": "從 AI 硬體大國到智慧服務經濟，展望 2027 臺灣數位平台產業",
+     "summary": "DEAT 專欄展望台灣數位平台與 AI 助理服務經濟（未經原文確認，依 Feedly 摘要整理）",
+     "url": "https://techorange.com/2026/12/30/deat-ai-agent/?utm_source=feedly&utm_medium=feed&utm_campaign=techorange_rss",
+     "topic": "AI 產業／專欄"
+    }
+   ]
+  },
+  {
+   "topic": "手機硬體／韌體",
+   "items": [
+    {
+     "title": "AirPods Pro 3 韌體災情，iPhone 系統資料暴增百 GB",
+     "summary": "韌體問題致 iPhone 系統資料暴增，整理檢查與 2 暫時解法（未經原文確認，依 Feedly 標題整理）",
+     "url": "https://mrmad.com.tw/airpods-pro-3-system-data-bug",
+     "topic": "手機硬體／韌體"
+    }
+   ]
+  },
+  {
+   "topic": "資安",
+   "items": [
+    {
+     "title": "三商家購資安事件，部分會員密碼遭變更、訂單資料遭未授權存取",
+     "summary": "12 月 28 日公告資安事件，部分會員密碼遭變更、三友藥妝訂單資料遭存取，整理會員自保方式（未經原文確認，依 Feedly 標題／摘要整理）",
+     "url": "https://www.inote.tw/simple-mart-cybersecurity-incident-20261228",
+     "topic": "資安"
+    }
+   ]
+  }
+ ],
+ "free": [
+  {
+   "name": "Amortization Calculator",
+   "platform": "iOS",
+   "feature": "輸入貸款金額、利率與年期計算每月供款，生成攤還表並評估額外還款效果",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/amortization-calculator-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-5/"
+  },
+  {
+   "name": "Explore the Flags",
+   "platform": "iOS",
+   "feature": "全球 195 國國旗、首都、語言學習與測驗",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/explore-the-flags-%e9%99%82%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Find Mosquito",
+   "platform": "iOS",
+   "feature": "鏡頭掃描牆壁標示蚊蟲，本機辨識",
+   "free_info": "原價 US $1.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/find-mosquito-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Highlights Creator",
+   "platform": "iOS",
+   "feature": "製作 Instagram 精選動態封面",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/highlights-creator-%e9%99%82%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Kido Garden",
+   "platform": "iOS",
+   "feature": "幼兒解謎花園遊戲，學齡前數數、分類、形狀辨識",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/kido-garden-toddler-games-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "LeaseKeeper",
+   "platform": "iOS",
+   "feature": "房屋交接拍照存證、生成可簽署報告，保障押金",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/leasekeeper-rental-records-%e9%99%82%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Limitless",
+   "platform": "iOS",
+   "feature": "習慣追蹤、任務待辦、日誌心情記錄與番茄專注計時整合管理",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/limitless-habit-tracker-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Lumen Cascade",
+   "platform": "iOS",
+   "feature": "太空背景三消益智遊戲",
+   "free_info": "原價 US $9.99，終生版限時免費兌換，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/lumen-cascade-match-3-puzzle-%e9%99%82%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Parti Move",
+   "platform": "iOS",
+   "feature": "球類賽前熱身、分隊與訓練回饋，每週球賽隨身訓練教練",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/parti-move-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Pomodoro 95",
+   "platform": "iOS",
+   "feature": "以 1995 年桌面硬體為靈感的番茄鐘專注計時器，旋鈕設定專注與休息，支援鎖定畫面與動態島即時活動",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/pomodoro-95-focus-timer-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Stock Calculators",
+   "platform": "iOS",
+   "feature": "股票回報與風險計算",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/stock-calculators-%e9%99%82%e6%99%82%e5%85%8d%e8%b2%bb-6/"
+  },
+  {
+   "name": "Suna Recipes",
+   "platform": "iOS",
+   "feature": "離線食譜查閱、單步煮食模式",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/suna-recipes-%e9%99%82%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "TaskGlade",
+   "platform": "iOS",
+   "feature": "本機優先 GTD 任務管理，收件匣捕捉想法轉行動與專案，支援期限提醒、每週檢視與 JSON 備份",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/taskglade-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Trick Shot Math",
+   "platform": "iOS",
+   "feature": "手寫作答的趣味數學練習遊戲",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/trick-shot-math-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/"
+  },
+  {
+   "name": "Ugo",
+   "platform": "iOS",
+   "feature": "嬰兒睡眠記錄與小睡時間預測，無帳戶無廣告",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/ugo-baby-sleep-tracker-naps-%e9%99%82%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Voice, Photo & Geometry Calc",
+   "platform": "iOS",
+   "feature": "中英文語音輸入算式、拍照數字求總和平均、求解 12 種幾何圖形",
+   "free_info": "原價 US $0.99，App Store 限時免費，全部四種模式免費使用，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/29/voice-photo-geometry-calc-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "White Noise Generator : Brown",
+   "platform": "iOS",
+   "feature": "白噪音／棕色／粉紅噪音播放，助眠專注",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/white-noise-generator-brown-%e9%99%82%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Yun Camera",
+   "platform": "iOS",
+   "feature": "直出電影感相片的智能相機，場景分析調色",
+   "free_info": "原價 US $0.99，App Store 限時免費，未載截止期限（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/yun-camera-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "Anthropic OSS Scanner",
+   "platform": "PC",
+   "feature": "Claude AI 資安掃描服務，協助開源專案修復安全問題（線上服務）",
+   "free_info": "免費服務，限符合資格、自願加入的開源專案核心維護者申請，未載截止期限（原文已確認）",
+   "url": "https://www.inote.tw/anthropic-oss-scanner-claude-security-research"
+  },
+  {
+   "name": "ChatGPT Images 2.6",
+   "platform": "PC",
+   "feature": "AI 生圖、局部修圖、GIF 動畫、SVG（網頁版／iOS／Android）",
+   "free_info": "全部方案包括免費方案可使用，免費帳號可基本生圖（原文已確認；由科技文另列）",
+   "url": "https://www.inote.tw/chatgpt-images-2-6"
+  },
+  {
+   "name": "Claude Sonnet 5.6",
+   "platform": "PC",
+   "feature": "AI 對話與代理任務（網頁版／iOS／Android）",
+   "free_info": "免費版預設模型，免費方案可使用（原文已確認；由科技文另列）",
+   "url": "https://www.inote.tw/claude-opus-5-6-sonnet-5-6-comparison"
+  },
+  {
+   "name": "Cool Map",
+   "platform": "PC",
+   "feature": "台灣步行導航，依日照遮蔭、雨天騎樓、夜間路燈偏好規劃路線，支援台北、新北、台中（網頁／PWA）",
+   "free_info": "免費網站，免下載 App、基本規劃免登入，未載截止期限（原文已確認）",
+   "url": "https://www.inote.tw/cool-map-taiwan-walking-navigation"
+  },
+  {
+   "name": "CopyQ",
+   "platform": "PC",
+   "feature": "剪貼簿管理，複製紀錄分頁整理、快捷鍵叫出（Windows／Mac／Linux）",
+   "free_info": "免費下載，免費開源，未載截止期限（原文已確認）",
+   "url": "https://pcrookie.com/copyq-clipboard-manager-guide/"
+  },
+  {
+   "name": "Descript",
+   "platform": "PC",
+   "feature": "逐字稿剪輯影片、字幕與 ChatGPT 指令剪片（macOS／Windows／網頁版）",
+   "free_info": "免費方案每月 1 小時媒體處理、一次性 100 AI credits，免費匯出 720p 含浮水印（原文已確認；Feedly 給定 URL 導向首頁，改列站內同題實際 URL）",
+   "url": "https://www.inote.tw/descript-video-editing-ai-workflows"
+  },
+  {
+   "name": "Everything",
+   "platform": "PC",
+   "feature": "收錄 52 款免費開源線上工具，替代 Office、Photoshop、AutoCAD、PDF 編輯器（網頁版）",
+   "free_info": "免費使用，免安裝免註冊，未載截止期限（原文已確認；Feedly 給定 URL 404，改列站內實際 URL）",
+   "url": "https://free.com.tw/puter-everything/"
+  },
+  {
+   "name": "Gamma AI",
+   "platform": "PC",
+   "feature": "AI 簡報工具，匯入 Word、PDF、PPTX 生成繁中投影片，匯出 PowerPoint、PDF、PNG（網頁版）",
+   "free_info": "Free 方案新帳號一次性 400 AI 點數，免費註冊不需信用卡，匯出保留標示（原文已確認）",
+   "url": "https://www.inote.tw/gamma-ai-presentation-tutorial"
+  },
+  {
+   "name": "Google Earth 網頁版",
+   "platform": "PC",
+   "feature": "衛星影像與歷史影像查閱（網頁版）",
+   "free_info": "免費使用，原文明確寫免費網頁版，未載截止期限（原文已確認；由科技文另列）",
+   "url": "https://pcrookie.com/google-earth-pro-desktop-download-end/"
+  },
+  {
+   "name": "Hiren's BootCD PE",
+   "platform": "PC",
+   "feature": "系統救援隨身碟，開機桌面先救資料再修復",
+   "free_info": "免費下載，未載截止期限（原文已確認）",
+   "url": "https://pcrookie.com/hirens-bootcd-pe-rescue-usb-guide/"
+  },
+  {
+   "name": "iMovie",
+   "platform": "PC",
+   "feature": "影片剪輯，剪片、字幕與轉場（Mac）",
+   "free_info": "免費下載，原文 FAQ 明確寫可免費下載，未載截止期限（原文已確認）",
+   "url": "https://www.inote.tw/imovie-beginner-travel-vlog-tutorial"
+  },
+  {
+   "name": "Keynote",
+   "platform": "PC",
+   "feature": "簡報製作，神奇移動與圖表動畫（Mac）",
+   "free_info": "一般建立／編輯／協作功能免費使用，部分 Creator Studio 進階功能另有方案（原文已確認）",
+   "url": "https://www.inote.tw/keynote-beginner-app-presentation"
+  },
+  {
+   "name": "Kopia",
+   "platform": "PC",
+   "feature": "加密備份，多時間點快照，外接硬碟、NAS、雲端都能備，去重複",
+   "free_info": "免費下載，免費開源，未載截止期限（原文已確認）",
+   "url": "https://pcrookie.com/kopia-backup-guide/"
+  },
+  {
+   "name": "LibreOffice Calc",
+   "platform": "PC",
+   "feature": "免費開源試算表，公式函數、圖表與費用分攤表，可開啟 XLS／XLSX（Windows／macOS／Linux）",
+   "free_info": "免費開源軟體，未載截止期限（原文已確認）",
+   "url": "https://www.inote.tw/libreoffice-calc-tutorial"
+  },
+  {
+   "name": "MAGI-2.5（Higgsfield）",
+   "platform": "PC",
+   "feature": "AI 影片生成、修改與延伸，最多 70 個參考素材（網頁版）",
+   "free_info": "官方列出 Free 方案與新帳號點數，點數有限（原文已確認；由科技文另列）",
+   "url": "https://www.inote.tw/magi-2-5-higgsfield-ai-video"
+  },
+  {
+   "name": "Meta Muse",
+   "platform": "PC",
+   "feature": "電腦版 AI 助理，整理檔案、收據報帳、批次改名與自動開程式等指令操作（Windows 範例）",
+   "free_info": "明確寫使用免費方案，10 件事做完每週用量僅 1%，免費額度日後可能調整（原文已確認；Feedly 給定 URL 404，改列站內同題實際 URL）",
+   "url": "http://steachs.com/archives/85257"
+  },
+  {
+   "name": "Napkin AI",
+   "platform": "PC",
+   "feature": "文字轉流程圖、心智圖與資訊圖表，匯出 PNG、PDF（網頁版，生成需桌面瀏覽器）",
+   "free_info": "Free 方案每週 500 AI 點數，PNG／PDF 不限次數匯出保留品牌標示（原文已確認；Feedly 給定 URL 導向首頁，改列站內同題實際 URL）",
+   "url": "https://www.inote.tw/napkin-ai-flowchart-tutorial"
+  },
+  {
+   "name": "OpenMAIC",
+   "platform": "PC",
+   "feature": "一句話生成 AI 互動課程投影片與講稿，可匯出 PPTX（網頁版）",
+   "free_info": "免註冊先試，免費方案訪客 50 積分、新用戶 3000 積分、每日登入 300 積分（原文已確認）",
+   "url": "https://pcrookie.com/openmaic-guide/"
+  },
+  {
+   "name": "PDF24 Creator",
+   "platform": "PC",
+   "feature": "離線 PDF 工具箱，合併、壓縮、OCR、轉檔不必上傳（Windows）",
+   "free_info": "免費版，個人與公司可用，未載截止期限（原文已確認）",
+   "url": "https://pcrookie.com/pdf24-creator-offline-pdf-toolbox-guide/"
+  },
+  {
+   "name": "Snap Deck HQ",
+   "platform": "PC",
+   "feature": "Mac 選單列指令面板，快捷鍵啟動應用、搜尋剪貼簿、批次整理檔案與轉換圖片（macOS）",
+   "free_info": "原價 US $49.99，終生版限時免費兌換，名額有限額滿即止（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/29/snap-deck-hq-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "The Survivalists",
+   "platform": "PC",
+   "feature": "荒島生存冒險遊戲，馴服猴子學習砍伐、建造與戰鬥，支援最多 4 人合作（Windows，Epic Games）",
+   "free_info": "Epic Games 限時免費領取，截止 2026-12-31 00:00（香港／台灣時間）（原文已確認）",
+   "url": "https://www.newmobilelife.com/2026/12/30/the-survivalists-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/"
+  },
+  {
+   "name": "VLC media player",
+   "platform": "PC",
+   "feature": "影音播放、字幕編碼修正、轉檔、錄影（Windows／macOS／Linux／iOS／Android）",
+   "free_info": "免費下載、免費開源，文內版本 3.0.24，未載截止期限（原文已確認）",
+   "url": "https://www.pcrookie.com/vlc-media-player-guide/"
+  },
+  {
+   "name": "Xournal++",
+   "platform": "PC",
+   "feature": "PDF 手寫筆記，講義畫重點、手寫批註再匯出 PDF，支援繪圖板壓力（Windows／Mac／Linux）",
+   "free_info": "免費下載，免費開源，未載截止期限（原文已確認）",
+   "url": "https://pcrookie.com/xournalpp-pdf-annotation-guide/"
+  }
+ ],
+ "notes": "SK Hynix 偷 RAM、Galaxy S27 系列、Galaxy S27 Ultra 未經原文確認，Feedly 給定 URL 回 410 且站內無同題實際 URL，依 Feedly 標題／摘要整理。\nGoogle 聖誕節遭駭（INSIDE）、AI 寫程式工程師價值、Google Cloud 資料上雲、韓國代理型 AI 個資指南、中國 AI 法草案、台達電泰國擴產（TechOrange 五篇）、LINE 稅務詐騙、Anyway Game Boy 隨身聽未經原文確認：INSIDE 與 TechOrange 遇 Cloudflare 阻擋，LINE 稅務詐騙與 Anyway 的 Feedly 連結失效且站內無同題實際 URL，皆依 Feedly 標題／摘要整理。\n晚間彙整未經原文確認者：TechOrange 三篇（Google Labs、AMD AI Developer Day、Gemini 4 程式碼遭竊）遇 Cloudflare 阻擋，其餘科技列未開原文者依 Feedly 標題／摘要足以分類，皆依摘要整理並逐列註明未經原文確認。"
+}
